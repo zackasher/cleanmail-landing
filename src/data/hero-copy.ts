@@ -3,10 +3,10 @@
 export const HERO_BOX_HEADING_START = "One";
 export const HERO_BOX_HEADING_END = "for everyone at home.";
 export const HERO_BOX_POINTS = [
-  { text: "Stop forwarding school and activity emails to another app. Cleanmail finds them in your Gmail." },
+  { text: "No forwarding. Cleanmail finds school and activity email in your Gmail." },
   { text: "School and activity email, sorted by kid." },
   { text: "Dates land on your shared Google Calendar automatically." },
-  { text: "Your digest summarizes only the senders you pick." },
+  { text: "Summarizes only the senders you pick." },
 ];
 export const HERO_TRIAL_LEAD = "Preview your digest before you pay.";
 // Real app screenshots of the test account (invented family), all already public on the site.

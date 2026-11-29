@@ -118,6 +118,10 @@ export const COMPARE_PATH = "/compare";
 export const SCHOOL_EMAIL_APPS_PATH = "/school-email-apps-compared";
 export const PLAY_STORE_URL = "https://play.google.com/store/apps/details?id=com.zackasher.cleanmail";
 // The query string makes browsers fetch the trimmed badge instead of the untrimmed one they cached.
+// Apple's official badge artwork (Download on the App Store, US, black). Apple asks for the official file, not a redraw.
+export const APP_STORE_BADGE_IMAGE_PATH = "/app-store-badge.svg";
+export const APP_STORE_BADGE_IMAGE_WIDTH = 120;
+export const APP_STORE_BADGE_IMAGE_HEIGHT = 40;
 export const PLAY_BADGE_IMAGE_PATH = "/google-play-badge.webp";
 export const PLAY_BADGE_IMAGE_WIDTH = 812;
 export const PLAY_BADGE_IMAGE_HEIGHT = 242;
