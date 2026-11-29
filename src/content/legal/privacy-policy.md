@@ -1,6 +1,6 @@
 # Privacy Policy
 
-**Last updated:** November 28, 2026
+**Last updated:** November 29, 2026
 
 Calibrate LLC ("we," "our," or "us") operates Cleanmail, an AI-powered email digest service available on iOS and Android, and on the web at app.cleanmailapp.com. This Privacy Policy explains what information we collect, how we use it, and the choices you have. By using Cleanmail, you agree to the practices described here.
 
@@ -151,7 +151,7 @@ To permanently delete your own personal data, see Section 7 (Account Deletion).
 
 Digest history is retained for the period you select in Settings (default 30 days; configurable up to 60 days). Older history is automatically deleted.
 
-You may permanently delete your account and all associated data at any time from within the app: Settings → Delete Account. If you have not started a subscription or free trial yet, you can also tap Leave and delete on the plan screen. When you delete your account, deletion is immediate, with one exception: if you set up Cleanmail but your first full digest hasn't arrived yet (a free first digest doesn't count), you choose between two equal options: **delete everything now**, or **keep my setup for 3 days** in case you come back.
+You may permanently delete your account and all associated data at any time from within the app: Settings → Delete Account. If you have not started a subscription or free trial yet, you can also tap Switch or Delete Account on the plan screen, then Delete my info and leave. When you delete your account, deletion is immediate, with one exception: if you set up Cleanmail but your first full digest hasn't arrived yet (a free first digest doesn't count), you choose between two equal options: **delete everything now**, or **keep my setup for 3 days** in case you come back.
 
 Either way, at the moment you delete, Cleanmail revokes its access to your Google account and to any other inboxes you linked (you link them again if you come back), stops reading your Gmail and stops writing to your calendar, and cancels a Google Play subscription's renewal. While it waits, Cleanmail does nothing with your account except record subscription updates from Apple or Google, so your plan is right if you come back. During those 3 days your data is held only so it can be restored to you; it is not used for anything else.
 
