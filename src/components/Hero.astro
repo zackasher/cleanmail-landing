@@ -7,12 +7,12 @@ import { HERO_BOX_HEADING_START, HERO_BOX_HEADING_END, HERO_BOX_POINTS, HERO_TRI
 const initialHeadingWord = HERO_PREVIEW_SLIDES[HERO_PREVIEW_SLIDES.length - 1].headingWord;
 
 const CHECK_ICON_PATH = "M9 16.2 4.8 12l-1.4 1.4L9 19 21 7l-1.4-1.4z";
-import { BRAND_SUBTITLE, TRIAL_PRICE_LINE, TRIAL_RENEWAL_LINE } from "../config";
+import { LOGO_ALT, BRAND_SUBTITLE, TRIAL_PRICE_LINE, TRIAL_RENEWAL_LINE } from "../config";
 import { PRESS_FEATURE } from "../data/press";
 ---
 <section class="hero">
   <div class="hero-inner">
-    <span class="logo-lock"><img class="logo" src="/logo-hero.webp" alt="Cleanmail" width="480" height="480" /><sup class="tm">™</sup></span>
+    <span class="logo-lock"><img class="logo" src="/logo-hero.webp" alt={LOGO_ALT} width="480" height="480" /><sup class="tm">™</sup></span>
     <p class="brand-sub">{BRAND_SUBTITLE}</p>
     <span class="hero-rule" aria-hidden="true"></span>
     <h1>Get the schedule <span class="accent">out of your head.</span></h1>

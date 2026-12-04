@@ -4,7 +4,7 @@ import { pageTitle } from "../page-title";
 import BaseLayout from "../layouts/BaseLayout.astro";
 import StoreBadge from "../components/StoreBadge.astro";
 import PlayStoreBadge from "../components/PlayStoreBadge.astro";
-import { APP_STORE_URL, PLAY_STORE_URL, STORE_BADGE_LABEL, ANDROID_STORE_LIVE, ANDROID_COMING_SOON_MESSAGE, APP_STORE_CAMPAIGN_BASE_URL, APP_STORE_PROVIDER_TOKEN, CAMPAIGN_SOURCE_PARAM, CAMPAIGN_SOURCE_PATTERN } from "../config";
+import { LOGO_ALT, APP_STORE_URL, PLAY_STORE_URL, STORE_BADGE_LABEL, ANDROID_STORE_LIVE, ANDROID_COMING_SOON_MESSAGE, APP_STORE_CAMPAIGN_BASE_URL, APP_STORE_PROVIDER_TOKEN, CAMPAIGN_SOURCE_PARAM, CAMPAIGN_SOURCE_PATTERN } from "../config";
 
 const HEADLINE = "Get Cleanmail on your phone";
 const PITCH = "Cleanmail turns school and activity email into a family calendar that builds itself.";
@@ -30,7 +30,7 @@ const PICK_HINT = "Pick your phone's store to download it.";
   </script>
   <section class="get">
     <div class="get-card">
-      <img class="get-logo" src="/logo.webp" {...imageSize("/logo.webp")} alt="Cleanmail" />
+      <img class="get-logo" src="/logo.webp" {...imageSize("/logo.webp")} alt={LOGO_ALT} />
       <h1>{HEADLINE}</h1>
       <p class="pitch">{PITCH}</p>
       <p class="hint">{PICK_HINT}</p>

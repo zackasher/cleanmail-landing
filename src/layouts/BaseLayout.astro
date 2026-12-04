@@ -2,7 +2,7 @@
 import Nav from "../components/Nav.astro";
 import Footer from "../components/Footer.astro";
 import { ClientRouter } from "astro:transitions";
-import { CLARITY_PROJECT_ID, APP_STORE_URL, PLAY_STORE_URL, SITE_DESCRIPTION_SHORT, SITE_DESCRIPTION_LONG, APP_STORE_NAME, SOCIAL_PROFILE_URLS, GOOGLE_TAG_ID, TRACKING_BLOCKED_COUNTRY_CODES, TRACKING_BLOCKED_TIME_ZONE_PREFIXES, VISITOR_COUNTRY_LOOKUP_PATH, COOKIE_CONSENT_STORAGE_KEY, COOKIE_CONSENT_ACCEPTED, COOKIE_CONSENT_REJECTED, COOKIE_CONSENT_MESSAGE, COOKIE_CONSENT_REGION_OFF_MESSAGE, DEFAULT_SHARE_IMAGE_ALT, APP_STORE_APP_ID, SCHEMA_PAGE_TYPE_WEB_PAGE, SCHEMA_PAGE_TYPE_NONE, SCHEMA_ORGANIZATION_ID, SCHEMA_WEBSITE_ID, SITE_ORIGIN } from "../config";
+import { CLARITY_PROJECT_ID, APP_STORE_URL, PLAY_STORE_URL, SITE_DESCRIPTION_SHORT, SITE_DESCRIPTION_LONG, APP_STORE_NAME, SOCIAL_PROFILE_URLS, GOOGLE_TAG_ID, TRACKING_BLOCKED_COUNTRY_CODES, TRACKING_BLOCKED_TIME_ZONE_PREFIXES, VISITOR_COUNTRY_LOOKUP_PATH, COOKIE_CONSENT_STORAGE_KEY, COOKIE_CONSENT_ACCEPTED, COOKIE_CONSENT_REJECTED, COOKIE_CONSENT_MESSAGE, COOKIE_CONSENT_REGION_OFF_MESSAGE, DEFAULT_SHARE_IMAGE_ALT, DEFAULT_SHARE_IMAGE_PATH, SCHEMA_SCREENSHOT_URLS, APP_STORE_APP_ID, SCHEMA_PAGE_TYPE_WEB_PAGE, SCHEMA_PAGE_TYPE_NONE, SCHEMA_ORGANIZATION_ID, SCHEMA_WEBSITE_ID, SITE_ORIGIN } from "../config";
 export interface Props {
   title: string;
   description?: string;
@@ -21,7 +21,7 @@ export interface Props {
 const {
   title,
   description = SITE_DESCRIPTION_SHORT,
-  image = "/og.png",
+  image = DEFAULT_SHARE_IMAGE_PATH,
   imageAlt = DEFAULT_SHARE_IMAGE_ALT,
   faqSchema,
   noindex = false,
@@ -193,6 +193,7 @@ import { PRESS_NEWS_ARTICLE } from "../data/press";
   <meta property="og:title" content={title} />
   <meta property="og:description" content={description} />
   <meta property="og:type" content="website" />
+  <meta property="og:site_name" content={APP_STORE_NAME} />
   <meta property="og:image" content={new URL(image, "https://cleanmailapp.com").href} />
   <meta property="og:image:width" content="1200" />
   <meta property="og:image:height" content="630" />
@@ -209,6 +210,7 @@ import { PRESS_NEWS_ARTICLE } from "../data/press";
     "@id": SCHEMA_WEBSITE_ID,
     "url": SITE_ORIGIN,
     "name": "Cleanmail",
+    "alternateName": APP_STORE_NAME,
     "publisher": { "@id": SCHEMA_ORGANIZATION_ID }
   })} />
   {pageSchema && <script type="application/ld+json" set:html={JSON.stringify(pageSchema)} />}
@@ -217,6 +219,7 @@ import { PRESS_NEWS_ARTICLE } from "../data/press";
     "@type": "Organization",
     "@id": SCHEMA_ORGANIZATION_ID,
     "name": "Cleanmail",
+    "alternateName": APP_STORE_NAME,
     "legalName": "Calibrate LLC",
     "url": "https://cleanmailapp.com",
     "logo": "https://cleanmailapp.com/logo.png",
@@ -237,8 +240,8 @@ import { PRESS_NEWS_ARTICLE } from "../data/press";
     "installUrl": APP_STORE_URL,
     "downloadUrl": APP_STORE_URL,
     "sameAs": [APP_STORE_URL, PLAY_STORE_URL],
-    "image": "https://cleanmailapp.com/og.png",
-    "screenshot": "https://cleanmailapp.com/Digest_Sample.png",
+    "image": new URL(DEFAULT_SHARE_IMAGE_PATH, SITE_ORIGIN).href,
+    "screenshot": SCHEMA_SCREENSHOT_URLS,
     "publisher": { "@type": "Organization", "name": "Calibrate LLC" },
     "description": SITE_DESCRIPTION_LONG,
     "offers": [

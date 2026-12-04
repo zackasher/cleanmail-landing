@@ -1,6 +1,6 @@
 ---
 import { imageSize } from "../data/image-sizes";
-import { WEB_APP_URL, WEB_APP_SIGN_IN_LABEL } from "../config";
+import { WEB_APP_URL, WEB_APP_SIGN_IN_LABEL, LOGO_ALT } from "../config";
 import { SWITCHING_PAGES } from "../data/switching-from";
 import { FEATURE_PAGES, FEATURE_PAGES_PATH_PREFIX } from "../data/feature-pages";
 const path = Astro.url.pathname.replace(/\/$/, "") || "/";
@@ -40,7 +40,7 @@ const links = [
 ---
 <nav transition:persist class:list={[{ compact: !isHome }]}>
   <a class="wordmark" href="/" aria-label="Cleanmail home">
-    <img src="/icon.webp" {...imageSize("/icon.webp")} alt="Cleanmail" class="mark" />
+    <img src="/icon.webp" {...imageSize("/icon.webp")} alt={LOGO_ALT} class="mark" />
   </a>
   <div class="navright">
     <div class="seg">

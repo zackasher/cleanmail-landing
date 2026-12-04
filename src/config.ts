@@ -158,5 +158,9 @@ export const ABOUT_FOOTER_LABEL = "About Zack";
 export const FOUNDER_LEGAL_NAME = "Zachary Asher";
 export const FOUNDER_JOB_TITLE = "Founder";
 export const FAQ_PAGE_TITLE = "Cleanmail FAQ: setup, pricing and privacy";
-export const DEFAULT_SHARE_IMAGE_ALT = "Cleanmail. Stop reading every email, just read the words that matter.";
+// Share picture in the same style as the invite card (/og/invite.png), with the full app name and real app screens, so AI image search can tell us from Clean Email (Marketing 11/30).
+export const DEFAULT_SHARE_IMAGE_PATH = "/og-family-inbox.png";
+export const DEFAULT_SHARE_IMAGE_ALT = "Get the schedule out of your head. Cleanmail: Family Inbox, with two iPhones showing a digest sorted by kid and the family calendar.";
+export const SCHEMA_SCREENSHOT_URLS = [`${SITE_ORIGIN}/Digest_Sample.png`, `${SITE_ORIGIN}/feat-weekly-1018.webp`];
+export const LOGO_ALT = APP_STORE_NAME;
 export const BLOG_SHARE_IMAGE_DIRECTORY = "/og/blog";
