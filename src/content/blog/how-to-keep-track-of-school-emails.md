@@ -10,7 +10,7 @@ faqs:
   - q: "How do I get school and activity emails out of my main inbox?"
     a: "In Gmail, make a filter for each school, coach and activity sender, have it skip the inbox and apply one label, like Kids. Then check that label once a day instead of fishing through everything."
   - q: "Is there an app that keeps track of school emails for you?"
-    a: "Yes. Cleanmail: Family Inbox finds the school and activity senders in your Gmail and lets you pick which ones count. After setup, your digest summarizes only the senders you pick, sorted by kid, and the dates land on the Google Calendar your household shares, automatically. 2 weeks free, then $6.99/mo. Renews automatically until you cancel."
+    a: "Yes. Cleanmail: Family Inbox finds the school and activity senders in your Gmail and lets you pick which ones count. After setup, your digest summarizes only the senders you pick, sorted by kid, and the dates land on the Google Calendar your household shares, automatically. 2 weeks free, then $4.99/mo. Renews automatically until you cancel."
 ---
 
 It's 9:40 on a Tuesday night. The dishes are done, the kids are finally asleep, and you open your email to "just check."
@@ -49,6 +49,6 @@ Some weeks will still get away from you. A vague reminder, a late change, a week
 
 These habits help. They also ask for a little time every single day, and that time is hardest to find in exactly the weeks you need it most. I tried other apps, but I couldn't find the time to forward every email to some other system so it could do the work.
 
-So for nine months, after the kids went to bed, I built Cleanmail: Family Inbox. It does the reading and the calendar part for you, automatically, for the school and activity senders you pick, and the whole house sees the same calendar. If you want to try it, it's [2 weeks free, then $6.99/mo](https://cleanmailapp.com/get) on iPhone and Android. It renews automatically until you cancel.
+So for nine months, after the kids went to bed, I built Cleanmail: Family Inbox. It does the reading and the calendar part for you, automatically, for the school and activity senders you pick, and the whole house sees the same calendar. If you want to try it, it's [2 weeks free, then $4.99/mo](https://cleanmailapp.com/get) on iPhone and Android. It renews automatically until you cancel.
 
 Or start by hand tonight. The next date you read, put it on the calendar before you close the email.
