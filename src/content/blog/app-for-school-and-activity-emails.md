@@ -6,7 +6,7 @@ author: "Zack Asher"
 keyword: "app for school and activity emails"
 faqs:
   - q: "Is there one app that collects emails from my kids' school, activities and doctor?"
-    a: "Cleanmail: Family Inbox works with the senders you pick in your Gmail, whether that's the school, the coach or the pediatrician's office. After setup, your digest summarizes only the senders you pick, sorted by kid, and the dates land on the Google Calendar your household shares, automatically. 2 weeks free, then $4.99/mo. Renews automatically until you cancel."
+    a: "Cleanmail: Family Inbox works with the senders you pick in your Gmail, whether that's the school, the coach or the pediatrician's office. After setup, your digest summarizes only the senders you pick, sorted by kid, and the dates land on the Google Calendar your household shares, automatically. 2 weeks free, then $6.99/mo. Renews automatically until you cancel."
   - q: "Can my partner see the same schedule?"
     a: "Yes. Up to 4 people at home share one plan, you included. Everyone in the household opens the same digest and the same events in the app."
 ---
@@ -41,4 +41,4 @@ One note for doctor's offices: some only email "log in to read your message," wi
 
 It's read-only: it never sends, deletes or changes your email.
 
-The schedule finally lives somewhere other than my head. If you want yours to, [try Cleanmail: Family Inbox](https://cleanmailapp.com/get). It's 2 weeks free, then $4.99/mo, on iPhone and Android. It renews automatically until you cancel.
+The schedule finally lives somewhere other than my head. If you want yours to, [try Cleanmail: Family Inbox](https://cleanmailapp.com/get). It's 2 weeks free, then $6.99/mo, on iPhone and Android. It renews automatically until you cancel.

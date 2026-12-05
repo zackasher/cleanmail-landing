@@ -54,4 +54,4 @@ That is the slow part of any template: reading every email and copying each date
 
 That copying is what Cleanmail does for you. You pick the school, sports and activity senders in Gmail. Cleanmail sums them up in one short digest sorted by kid and puts the dates on a calendar everyone at home shares, with two-way Google Calendar sync. Got a paper flyer? Snap a photo and it lands on the calendar too. Your digest summarizes only the senders you pick.
 
-It is on iPhone and Android and works with Gmail. 14 days free, then $4.99 a month or $39.99 a year. Renews automatically until you cancel. Up to 4 people at home share one plan.
+It is on iPhone and Android and works with Gmail. 14 days free, then $6.99 a month or $68.99 a year. Renews automatically until you cancel. Up to 4 people at home share one plan.
