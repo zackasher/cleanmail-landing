@@ -90,6 +90,7 @@ export const CURRENT_TERMS_NOTICE = "These Terms took effect November 13, 2026. 
 export const ARCHIVED_TERMS_NOTICE_BEFORE = "This is an earlier version of our Terms, in effect from";
 export const ARCHIVED_TERMS_NOTICE_AFTER = "The current Terms are at";
 export const TERMS_ARCHIVE = {
+  "2026-11-13": { path: "/terms/2026-11-13", label: "November 13, 2026", effectiveRange: "November 13 to December 4, 2026" },
   "2026-11-09": { path: "/terms/2026-11-09", label: "November 9, 2026", effectiveRange: "November 9 to November 12, 2026" },
   "2026-11-03": { path: "/terms/2026-11-03", label: "November 3, 2026", effectiveRange: "November 3 to November 8, 2026" },
   "2026-11-01": { path: "/terms/2026-11-01", label: "November 1, 2026", effectiveRange: "November 1 to November 2, 2026" },
