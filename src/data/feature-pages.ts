@@ -117,8 +117,9 @@ export const FEATURE_PAGES: FeaturePage[] = [
     // the full posts and is read, but comes in the evening, so same-day notices can arrive late.
     // Counsel 11/18 6 PM CT: no "Digest comes once a day" line. On Digest, ParentSquare still emails other
     // messages all day, so that line read as if everything waits a day.
-    // Timing line is Counsel's, word for word (counsel-to-web-1795043000000): CA measured ~2 s median processing
-    // but there is no guaranteed worst case, so never "instantly", "in real time", "immediately" or a number.
+    // Timing line is Counsel's, word for word (counsel-to-web-20261207-0010, 12/7): Cleanmail is push, not polling;
+    // CA measured a 3.7 s median, but there is no guaranteed maximum, so "usually" stays and never "instantly",
+    // "real-time" or any maximum time.
     // Counsel 11/18 (counsel-to-web-1795043050000): no "when it is sent" (same instant claim), and teachers email
     // through ParentSquare all day even on Digest, so every parent picks the teachers too.
     // Settings path verified on Zack's own ParentSquare app 11/16 (claude/research/email-setup-steps_recheck_2026-11-16.md);
@@ -137,7 +138,7 @@ export const FEATURE_PAGES: FeaturePage[] = [
     ],
     steps: [
       { title: "Turn on email in ParentSquare", body: "In the app: Menu, Account, Notifications. Under Posts, turn on Email Notifications." },
-      { title: "Choose Instant", body: "They show up in Cleanmail within minutes of reaching your inbox." },
+      { title: "Choose Instant", body: "Cleanmail usually picks up a new email within seconds of it reaching Gmail." },
       { title: "Pick them in Cleanmail", body: "In People setup, under the School activity, search for ParentSquare. Add each school and teacher that messages you." },
     ],
     screenshot: SENDERS_SCREENSHOT,
