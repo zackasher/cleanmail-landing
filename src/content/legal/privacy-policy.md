@@ -1,6 +1,6 @@
 # Privacy Policy
 
-**Last updated:** November 29, 2026
+**Last updated:** December 7, 2026
 
 Calibrate LLC ("we," "our," or "us") operates Cleanmail, an AI-powered email digest service available on iOS and Android, and on the web at app.cleanmailapp.com. This Privacy Policy explains what information we collect, how we use it, and the choices you have. By using Cleanmail, you agree to the practices described here.
 
@@ -149,7 +149,7 @@ To permanently delete your own personal data, see Section 7 (Account Deletion).
 
 ## 7. Data Retention and Account Deletion
 
-Digest history is retained for the period you select in Settings (default 30 days; configurable up to 60 days). Older history is automatically deleted.
+Digest history is retained for the period you select in Settings (default 30 days; configurable up to 60 days). Older history is automatically deleted. We keep your most recent digest until a new one replaces it or you delete your account.
 
 You may permanently delete your account and all associated data at any time from within the app: Settings → Delete Account. If you have not started a subscription or free trial yet, you can also tap Switch or Delete Account on the plan screen, then Delete my info and leave. When you delete your account, deletion is immediate, with one exception: if you set up Cleanmail but your first full digest hasn't arrived yet (a free first digest doesn't count), you choose between two equal options: **delete everything now**, or **keep my setup for 3 days** in case you come back.
 
@@ -167,7 +167,9 @@ If you joined someone else's shared digest, you have no setup of your own to kee
 - If you are a **Household Lead** or **Household Member** (you joined someone else's digest), deleting your account removes you from that shared digest. The shared digest itself, and the content you contributed to it, remain for the Primary and the rest of the household. Your own profile and personal data are deleted, including the notes you left. Emoji reactions you left stay on the shared digest without your name.
 - If you are the **Primary** (you created the shared digest), deleting your account deletes the shared digest and all of its content for everyone in the household. Everyone else is removed at the moment you delete, even if you keep your setup for 3 days, and, on their next use of Cleanmail, would need to start their own digest and subscription. If you come back within 3 days, you can invite them again.
 
-**If you never subscribe:** if you sign in and set up Cleanmail but never start a subscription or free trial, we may delete your account and everything set up in it after 30 days without use. This works the same way as deleting everything now yourself, including revoking our access to your Google account; there is no 3-day hold.
+**If you never subscribe:** if you sign in and set up Cleanmail but never start a subscription or free trial, we may delete your account and everything set up in it after 90 days without use. This works the same way as deleting everything now yourself, including revoking our access to your Google account; there is no 3-day hold.
+
+**If your free trial or subscription ends:** if your free trial or subscription has ended and you do not use Cleanmail for 12 months, we may delete your account the same way. We never delete an account while its App Store or Google Play subscription is still active.
 
 **What we keep after deletion:**
 - If your account ever received a free first digest, we keep a hashed (one-way scrambled) copy of your Google account's email address, so the same address does not get a second free first digest. We use it for nothing else.
@@ -243,7 +245,7 @@ We may update this Privacy Policy from time to time. When we make a material cha
 - **Your consent.** We read your Gmail and use your Google Calendar only after you allow it on Google's sign-in screen, and we send email content to Anthropic only after you agree on Cleanmail's AI screen. You can withdraw consent at any time: turn off AI in Settings, remove Cleanmail's access in your [Google account permissions](https://myaccount.google.com/permissions), or delete your account. Withdrawing consent stops future processing; it does not affect processing done before.
 - **The law.** We keep or disclose information when the law requires it (Section 11).
 
-**How long we keep it.** Digest history is kept for the period you choose in Settings, up to 60 days, and deleted automatically within a few days after that. Items you delete go to Trash and leave it after 3 days. Your profile, setup, and our records of your calendar events stay until you delete them or delete your account. If you never start a subscription or free trial, your account may be deleted after 30 days without use. After deletion we keep only what Section 7 lists under "What we keep after deletion." Section 7 describes deletion in full.
+**How long we keep it.** Digest history is kept for the period you choose in Settings, up to 60 days, and deleted automatically within a few days after that. We keep your most recent digest until a new one replaces it or you delete your account. Items you delete go to Trash and leave it after 3 days. Your profile, setup, and our records of your calendar events stay until you delete them or delete your account. If you never start a subscription or free trial, your account may be deleted after 90 days without use; if your trial or subscription has ended, after 12 months without use. After deletion we keep only what Section 7 lists under "What we keep after deletion." Section 7 describes deletion in full.
 
 **Your rights.** You can ask for a copy of your data, ask us to correct or delete it, ask us to limit or stop using it, and withdraw your consent. You also have the right to complain to the data protection authority in your country.
 
