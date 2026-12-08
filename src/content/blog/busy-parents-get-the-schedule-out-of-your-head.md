@@ -97,7 +97,7 @@ Score any app you're considering against these five:
 
 ### Where Cleanmail falls short on its own list
 
-Cleanmail is built around Gmail, so it starts from email. And at $6.99 a month, with up to 4 people at home joining free, it only earns its keep if the Sunday copying is costing you real time each week.
+Cleanmail is built around Gmail, so it starts from email. And at $4.99 a month, with up to 4 people at home joining free, it only earns its keep if the Sunday copying is costing you real time each week.
 
 ## How do you get a reluctant spouse to actually use a shared family calendar?
 
@@ -115,7 +115,7 @@ The best gift for the schedule-keeper in your house is taking a recurring task o
 
 ### Gifts that remove a recurring task
 
-Pay for the thing that does the copying. Cleanmail sums up the emails from the senders you pick into one short digest sorted by kid, and puts the dates on a calendar your household shares. It's $6.99 a month, and up to 4 people at home share one plan, you included. Handing over the mental load is the point; the card is just the delivery.
+Pay for the thing that does the copying. Cleanmail sums up the emails from the senders you pick into one short digest sorted by kid, and puts the dates on a calendar your household shares. It's $4.99 a month, and up to 4 people at home share one plan, you included. Handing over the mental load is the point; the card is just the delivery.
 
 ### Gifts that add clutter: what to skip
 

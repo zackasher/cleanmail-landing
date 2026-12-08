@@ -69,7 +69,7 @@ Cleanmail is also #4 in Bragging Mommy's <a href="https://www.thebraggingmommy.c
 
 **Good for:** families whose dates show up in Gmail and who are tired of copying them by hand.
 
-**Watch out for:** it works with Gmail and Google Calendar only. There's no free tier: it's 14 days free, then $6.99 a month or $68.99 a year, renewing automatically until you cancel.
+**Watch out for:** it works with Gmail and Google Calendar only. There's no free tier: it's 14 days free, then $4.99 a month or $39.99 a year, renewing automatically until you cancel.
 
 ## Which family calendar app should you pick?
 

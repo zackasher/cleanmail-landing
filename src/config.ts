@@ -3,9 +3,9 @@ export const SITE_STAGE: SiteStage = "launched";
 export const APP_STORE_APP_ID = "6777857105";
 export const APP_STORE_URL = `https://apps.apple.com/app/id${APP_STORE_APP_ID}`;
 
-export const PRICE_MONTHLY = "$6.99";
-export const PRICE_YEARLY = "$68.99";
-export const PRICE_YEARLY_PER_MONTH = "$5.75";
+export const PRICE_MONTHLY = "$4.99";
+export const PRICE_YEARLY = "$39.99";
+export const PRICE_YEARLY_PER_MONTH = "$3.33";
 export const TRIAL_DAYS = 14;
 export const HOUSEHOLD_SIZE = 4;
 // Counsel 11/9: every free-trial claim carries the length, the price after it, and automatic renewal.
@@ -18,11 +18,11 @@ export const TRIAL_BADGE = "2 weeks free";
 // Plain-text pricing for AI answer engines (Marketing 11/23, ai-seo audit); linked from /pricing and llms.txt.
 export const PRICING_MARKDOWN_PATH = "/pricing.md";
 export const PRICING_MARKDOWN_LABEL = "Pricing in plain text";
-// The yearly price saves about two months against paying monthly. It sits under the price, not in a badge, so it is not read as a second trial.
-export const YEARLY_SAVINGS_NOTE = "2 months free";
-// Zack 11/16 5:27 PM ET: Yearly is the plan we point parents to. The anchor must stay true: PRICE_YEARLY / 12 is $5.75, under $6.
+// The yearly price saves about three months against paying monthly ($39.99 vs 12 x $4.99 = $59.88; the app plan screen also says 3, lib/paywallMath freeMonthsOnYearly). It sits under the price, not in a badge, so it is not read as a second trial.
+export const YEARLY_SAVINGS_NOTE = "3 months free";
+// Zack 11/16 5:27 PM ET: Yearly is the plan we point parents to. The anchor must stay true: the anchor prints PRICE_YEARLY_PER_MONTH, which must equal PRICE_YEARLY / 12 rounded down (Zack 12/5 picked the exact number).
 export const BEST_VALUE_BADGE = "Best value";
-export const YEARLY_VALUE_ANCHOR = "Less than $6 a month, for everyone at home.";
+export const YEARLY_VALUE_ANCHOR = `${PRICE_YEARLY_PER_MONTH} a month, billed yearly, for everyone at home.`;
 export const COMPETITOR_FACTS_CHECKED_ON = "October 2, 2026";
 export const FOUNDER_NAME = "Zack Asher";
 
