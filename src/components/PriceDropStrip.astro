@@ -1,0 +1,27 @@
+---
+import { PRICE_MONTHLY, PRICE_YEARLY, PRICE_DROP_OLD_MONTHLY, PRICE_DROP_OLD_YEARLY, PRICE_DROP_LEAD, PRICE_DROP_WAS_LAST_DAY, PRICE_DROP_STRIP_LAST_DAY, PRICE_DROP_TIME_ZONE } from "../config";
+---
+<a href="/pricing" class="price-drop" data-price-drop hidden>
+  <span data-price-drop-was hidden>{PRICE_DROP_LEAD} was <s>{PRICE_DROP_OLD_MONTHLY}</s> now <strong>{PRICE_MONTHLY}/month</strong>, or was <s>{PRICE_DROP_OLD_YEARLY}</s> now <strong>{PRICE_YEARLY}/year</strong>.</span>
+  <span data-price-drop-plain hidden>{PRICE_DROP_LEAD} <strong>{PRICE_MONTHLY}/month</strong> or <strong>{PRICE_YEARLY}/year</strong>.</span>
+</a>
+<!-- ponytail: the strip ships hidden and this script picks the phase by today's Central date, so a cached page never shows the "was" prices after their last day. -->
+<script is:inline data-astro-rerun define:vars={{ wasLastDay: PRICE_DROP_WAS_LAST_DAY, stripLastDay: PRICE_DROP_STRIP_LAST_DAY, timeZone: PRICE_DROP_TIME_ZONE }}>
+  (function () {
+    const strip = document.querySelector("[data-price-drop]");
+    if (!strip) return;
+    const today = new Intl.DateTimeFormat("en-CA", { timeZone, year: "numeric", month: "2-digit", day: "2-digit" }).format(new Date());
+    if (today > stripLastDay) return;
+    const showsWasPrices = today <= wasLastDay;
+    strip.querySelector(showsWasPrices ? "[data-price-drop-was]" : "[data-price-drop-plain]").hidden = false;
+    strip.hidden = false;
+  })();
+</script>
+<style>
+  .price-drop{display:block;text-align:center;padding:9px 16px;background:var(--navy);color:#fff;font-size:14.5px;line-height:1.4;text-decoration:none}
+  .price-drop[hidden]{display:none}
+  .price-drop s{color:rgba(255,255,255,.6)}
+  .price-drop strong{font-weight:600;color:#fff}
+  .price-drop:hover{background:#252e48}
+  .price-drop:focus-visible{outline:3px solid var(--purple);outline-offset:-3px}
+</style>
