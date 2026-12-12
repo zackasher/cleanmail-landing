@@ -1,9 +1,25 @@
 ---
 import { pageTitle } from "../page-title";
 import LegalLayout from "../layouts/LegalLayout.astro";
-import { Content } from "../content/legal/privacy-policy.md";
+import { compiledContent } from "../content/legal/privacy-policy.md";
+import { CURRENT_PRIVACY_NOTICE, PRIVACY_ARCHIVE } from "../config";
+
+const archivesNewestFirst = Object.values(PRIVACY_ARCHIVE);
+const lastArchiveIndex = archivesNewestFirst.length - 1;
+
+// The Privacy Policy file is synced from the app repo, so the notice is placed after its first paragraph (the "Last updated" line) here rather than written into the file.
+const privacyHtml = await compiledContent();
+const dateLineEnd = privacyHtml.indexOf("</p>") + "</p>".length;
+const privacyBeforeNotice = privacyHtml.slice(0, dateLineEnd);
+const privacyAfterNotice = privacyHtml.slice(dateLineEnd);
 ---
 
 <LegalLayout title={pageTitle("Privacy Policy")} description="How Cleanmail handles your data: read-only Gmail access, a digest that summarizes only the senders you pick, never sold, and how to delete your account.">
-  <Content />
+  <Fragment set:html={privacyBeforeNotice} />
+  <p class="privacy-version-notice">{CURRENT_PRIVACY_NOTICE}{archivesNewestFirst.map((archive, index) => <>{index === 0 ? " " : index === lastArchiveIndex ? " and " : ", "}{archive.label} (<a href={archive.path}>{archive.path}</a>)</>)}.</p>
+  <Fragment set:html={privacyAfterNotice} />
 </LegalLayout>
+
+<style>
+  .privacy-version-notice{padding:12px 16px;border:1px solid var(--line);border-radius:12px;background:#f7f9ff}
+</style>

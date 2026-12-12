@@ -93,6 +93,14 @@ export const BLOG_SLUG_ORGANIZE_GMAIL = "how-to-organize-school-emails-in-gmail"
 
 // Earlier Terms stay published so anyone can see what they agreed to; wording from Head Counsel, 2026-11-01; every Terms text that was ever live gets an archive, because a dispute turns on the exact text the parent agreed to (Counsel, 2026-11-13).
 export const CURRENT_TERMS_PATH = "/terms";
+export const CURRENT_PRIVACY_PATH = "/privacy";
+export const CURRENT_PRIVACY_NOTICE = "This Privacy Policy took effect December 12, 2026. Earlier version:";
+export const ARCHIVED_PRIVACY_NOTICE_BEFORE = "This is an earlier version of our Privacy Policy, in effect from";
+export const ARCHIVED_PRIVACY_NOTICE_AFTER = "The current Privacy Policy is at";
+// Archived from 12/12 on (Counsel 12/12). Versions before December 7, 2026 were not archived on this site.
+export const PRIVACY_ARCHIVE = {
+  "2026-12-07": { path: "/privacy/2026-12-07", label: "December 7, 2026", effectiveRange: "December 7 to December 12, 2026" },
+};
 export const CURRENT_TERMS_NOTICE = "These Terms took effect December 7, 2026. The only change from the previous version is lower subscription prices: $4.99 per month or $39.99 per year. Earlier versions:";
 export const ARCHIVED_TERMS_NOTICE_BEFORE = "This is an earlier version of our Terms, in effect from";
 export const ARCHIVED_TERMS_NOTICE_AFTER = "The current Terms are at";
