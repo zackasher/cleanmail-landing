@@ -22,8 +22,8 @@ export const SWITCHING_OPENER_TAIL = "Cleanmail does the school and activity ema
 export const SWITCHING_TRADEMARK_LINE = "TimeTree, Cozi and Skylight are trademarks of their owners. Cleanmail is not affiliated with them.";
 
 // Real app screenshots of the test account (invented family), already public on the site.
-const DIGEST_SCREENSHOT: SwitchingScreenshot = { src: "/Digest_Sample.webp", width: 886, height: 1920, alt: "A Cleanmail digest sorted by kid, with school and activity events" };
-const CALENDAR_SCREENSHOT: SwitchingScreenshot = { src: "/feat-weekly-1018.webp", width: 520, height: 1127, alt: "The Cleanmail Events tab in Month view, with event dots on the calendar" };
+const DIGEST_SCREENSHOT: SwitchingScreenshot = { src: "/cleanmail-digest-sorted-by-kid.webp", width: 886, height: 1920, alt: "A Cleanmail digest sorted by kid, with school and activity events" };
+const CALENDAR_SCREENSHOT: SwitchingScreenshot = { src: "/cleanmail-family-calendar-month.webp", width: 520, height: 1127, alt: "The Cleanmail Events tab in Month view, with event dots on the calendar" };
 
 export const SWITCHING_PAGES: SwitchingPage[] = [
   {

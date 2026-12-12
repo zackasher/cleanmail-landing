@@ -25,9 +25,9 @@ export type FeaturePage = {
   afterLede?: string;
 };
 
-const SENDERS_SCREENSHOT: FeatureScreenshot = { src: "/hiw107-senders.webp", width: 520, height: 1127, alt: "Cleanmail setup, picking the school and activity senders to follow" };
-const VOICE_SCREENSHOT: FeatureScreenshot = { src: "/feat-voice.webp", width: 520, height: 1127, alt: "Adding an event by voice, with a live waveform", waveform: true };
-const ADD_MENU_SCREENSHOT: FeatureScreenshot = { src: "/feat-add-1018.webp", width: 520, height: 1127, alt: "The add menu open on Home: add event, photos, camera, and voice" };
+const SENDERS_SCREENSHOT: FeatureScreenshot = { src: "/cleanmail-setup-pick-senders.webp", width: 520, height: 1127, alt: "Cleanmail setup, picking the school and activity senders to follow" };
+const VOICE_SCREENSHOT: FeatureScreenshot = { src: "/cleanmail-add-event-by-voice.webp", width: 520, height: 1127, alt: "Adding an event by voice, with a live waveform", waveform: true };
+const ADD_MENU_SCREENSHOT: FeatureScreenshot = { src: "/cleanmail-add-event-menu.webp", width: 520, height: 1127, alt: "The add menu open on Home: add event, photos, camera, and voice" };
 
 export const FEATURE_PAGES: FeaturePage[] = [
   {

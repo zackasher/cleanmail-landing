@@ -12,9 +12,9 @@ export const HERO_TRIAL_LEAD = "Preview your digest before you pay.";
 // Real app screenshots of the test account (invented family), all already public on the site.
 // Same order as the app: Events (Month, List) to the left of Home (Digest), which shows first.
 export const HERO_PREVIEW_SLIDES = [
-  { label: "Month", headingWord: "calendar", src: "/feat-weekly-1018.webp", width: 520, height: 1127, alt: "The Cleanmail Events tab in Month view, with event dots on the calendar" },
-  { label: "List", headingWord: "schedule", src: "/feat-cancel-1018.webp", width: 520, height: 1127, alt: "The Cleanmail Events tab in List view, with a cancelled soccer practice" },
-  { label: "Digest", headingWord: "digest", src: "/Digest_Sample.webp", width: 886, height: 1920, alt: "The Cleanmail app showing a digest sorted by kid, with school events for Liam", collapsedSrc: "/hero-preview-poster.webp", collapsedAlt: "The same digest with every banner folded, showing Liam and Sara at a glance" },
+  { label: "Month", headingWord: "calendar", src: "/cleanmail-family-calendar-month.webp", width: 520, height: 1127, alt: "The Cleanmail Events tab in Month view, with event dots on the calendar" },
+  { label: "List", headingWord: "schedule", src: "/cleanmail-cancelled-event-list.webp", width: 520, height: 1127, alt: "The Cleanmail Events tab in List view, with a cancelled soccer practice" },
+  { label: "Digest", headingWord: "digest", src: "/cleanmail-digest-sorted-by-kid.webp", width: 886, height: 1920, alt: "The Cleanmail app showing a digest sorted by kid, with school events for Liam", collapsedSrc: "/cleanmail-family-inbox-app-iphone.webp", collapsedAlt: "The same digest with every banner folded, showing Liam and Sara at a glance" },
 ];
 export const HERO_PREVIEW_AUTO_ADVANCE_MS = 2000;
 export const HERO_PREVIEW_PEEK_DELAY_MS = 1200;
