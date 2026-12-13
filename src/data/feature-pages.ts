@@ -26,6 +26,7 @@ export type FeaturePage = {
 };
 
 const SENDERS_SCREENSHOT: FeatureScreenshot = { src: "/cleanmail-setup-pick-senders.webp", width: 520, height: 1127, alt: "Cleanmail setup, picking the school and activity senders to follow" };
+const PARENTSQUARE_SENDER_SCREENSHOT: FeatureScreenshot = { src: "/cleanmail-parentsquare-sender.webp", width: 520, height: 1127, alt: "Cleanmail setup review, with a ParentSquare sender under the School activity" };
 const VOICE_SCREENSHOT: FeatureScreenshot = { src: "/cleanmail-add-event-by-voice.webp", width: 520, height: 1127, alt: "Adding an event by voice, with a live waveform", waveform: true };
 const ADD_MENU_SCREENSHOT: FeatureScreenshot = { src: "/cleanmail-add-event-menu.webp", width: 520, height: 1127, alt: "The add menu open on Home: add event, photos, camera, and voice" };
 
@@ -141,7 +142,7 @@ export const FEATURE_PAGES: FeaturePage[] = [
       { title: "Choose Instant", body: "Cleanmail usually picks up a new email within seconds of it reaching Gmail." },
       { title: "Pick them in Cleanmail", body: "In People setup, under the School activity, search for ParentSquare. Add each school and teacher that messages you." },
     ],
-    screenshot: SENDERS_SCREENSHOT,
+    screenshot: PARENTSQUARE_SENDER_SCREENSHOT,
     // Zack 11/18: not the only app. The "if it emails you the full message" condition must stay (Marketing).
     afterLede: "Not on ParentSquare? Any school or activity app works the same way if it emails you the full message.",
     footnote: "ParentSquare is a trademark of its owner. Cleanmail is not affiliated with ParentSquare.",
