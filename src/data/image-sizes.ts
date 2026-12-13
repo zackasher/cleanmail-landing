@@ -14,6 +14,7 @@ const IMAGE_SIZES: Record<string, ImageSize> = {
   "/cleanmail-setup-family.webp": { width: 720, height: 1561 },
   "/cleanmail-setup-activities.webp": { width: 720, height: 1561 },
   "/cleanmail-setup-pick-senders.webp": { width: 720, height: 1561 },
+  "/cleanmail-setup-questions.webp": { width: 720, height: 1561 },
   "/cleanmail-setup-building-digest.webp": { width: 720, height: 1561 },
   "/cleanmail-first-digest.webp": { width: 720, height: 1558 },
   "/cleanmail-setup-plan.webp": { width: 720, height: 1558 },
