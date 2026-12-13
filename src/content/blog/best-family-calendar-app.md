@@ -2,7 +2,7 @@
 title: "Best Family Calendar App: 4 Picks for Busy Parents (2026)"
 description: "The best family calendar app depends on where your schedule starts. We compare Google Calendar, Cozi, FamilyWall and Cleanmail on price, sync and setup."
 date: "2026-10-25"
-updated: "2026-11-09"
+updated: "2026-12-12"
 author: "Zack Asher"
 keyword: "best family calendar app"
 faqs:
@@ -49,7 +49,7 @@ The free version is supported by ads, allows one reminder per attendee per appoi
 
 ## 3. FamilyWall: best all-in-one family hub
 
-FamilyWall says most of its features are free, with a Premium plan for more. FamilyWall's website lists Premium at $4.99 a month or $44.99 a year, with a 30-day free trial. The calendar is color-coded so you can see one person or the whole family. It runs on iPhone, iPad, Android and the web.
+FamilyWall says most of its features are free, with a Premium plan for more. FamilyWall's website lists Premium at $7.99 a month or $44.99 a year, with a 30-day free trial. The calendar is color-coded so you can see one person or the whole family. It runs on iPhone, iPad, Android and the web.
 
 Premium adds Google and Outlook Calendar sync and "Magic Import": forward an email to your family's FamilyWall address and it creates the event from the title, date, time and location. FamilyWall also has messaging, a family gallery, a locator and a meal planner.
 

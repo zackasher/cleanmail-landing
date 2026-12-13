@@ -2,7 +2,7 @@
 title: "Cozi vs FamilyWall: Which Family Organizer Fits You?"
 description: "Cozi vs FamilyWall compared on price, calendar sync, email import, ads and family size, using each app's own pages, plus when neither one is the answer."
 date: "2026-10-25"
-updated: "2026-11-06"
+updated: "2026-12-12"
 author: "Zack Asher"
 keyword: "cozi vs familywall"
 faqs:
@@ -25,7 +25,7 @@ I'm a dad of two. Every fact below comes from Cozi's and FamilyWall's own websit
 | | Cozi | FamilyWall |
 |---|---|---|
 | Free version | Yes, supported by ads | Yes, "most of the features are free" |
-| Paid plan | Gold, $39 a year; Max also offered | Premium, $4.99 a month or $44.99 a year on its website |
+| Paid plan | Gold, $39 a year; Max also offered | Premium, $7.99 a month or $44.99 a year on its website |
 | Free trial | Two weeks for Gold started on the web | 30 days of Premium |
 | Platforms | iPhone, Android, web | iPhone, iPad, Android, web |
 | Google Calendar | Read-only feeds each way | Sync with Premium |
@@ -36,7 +36,7 @@ I'm a dad of two. Every fact below comes from Cozi's and FamilyWall's own websit
 
 Both have a free version. Cozi's free version is supported by ads and sponsors, and its App Store listing says Gold unlocks events more than 30 days ahead. Gold is $39 a year on Cozi's plan page. Cozi also sells a Max plan with AI features; its own pages list two slightly different Max prices, so check the current one.
 
-FamilyWall says most of its features are free. Premium is $4.99 a month or $44.99 a year on FamilyWall's website, with a 30-day free trial. The App Store lists the monthly plan at a different price, so compare before you subscribe.
+FamilyWall says most of its features are free. Premium is $7.99 a month or $44.99 a year on FamilyWall's website, with a 30-day free trial.
 
 **Winner:** close. Cozi Gold costs less per year; FamilyWall gives you a longer trial.
 

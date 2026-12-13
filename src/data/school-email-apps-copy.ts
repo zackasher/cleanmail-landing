@@ -45,7 +45,7 @@ export const OTHER_APPS: ComparedApp[] = [
     bestFor: "A shared calendar and lists",
     facts: [
       { icon: ICON_PATHS.calendarHeart, text: "Long-running shared family calendar, lists and meal planning." },
-      { icon: ICON_PATHS.email, text: "Cozi Max ($79.99/yr) adds AI Event Import from email." },
+      { icon: ICON_PATHS.email, text: "Cozi Max ($79/yr) adds AI Event Import from email." },
     ],
   },
   {
