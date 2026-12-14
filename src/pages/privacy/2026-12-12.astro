@@ -1,0 +1,12 @@
+---
+import { pageTitle } from "../../page-title";
+import LegalLayout from "../../layouts/LegalLayout.astro";
+import ArchivedPrivacyNotice from "../../components/ArchivedPrivacyNotice.astro";
+import { Content } from "../../content/legal-archive/privacy-policy-2026-12-12.md";
+import { PRIVACY_ARCHIVE } from "../../config";
+---
+
+<LegalLayout title={pageTitle("Previous Privacy Policy")} noindex>
+  <ArchivedPrivacyNotice effectiveRange={PRIVACY_ARCHIVE["2026-12-12"].effectiveRange} />
+  <Content />
+</LegalLayout>
