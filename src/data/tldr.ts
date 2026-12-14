@@ -1,7 +1,6 @@
 // Copy: Marketing, claude/marketing/tldr-summaries.md (12/14). Page facts win over a box.
 
-export const TLDR_SHORT_ANSWER_LABEL = "Short answer";
-export const TLDR_BOTTOM_LINE_LABEL = "Bottom line";
+export const TLDR_LABEL = "TL;DR";
 
 const FEATURE_EMAIL_PATH = "/features/school-email-to-google-calendar";
 const COMPARE_PATH = "/compare";

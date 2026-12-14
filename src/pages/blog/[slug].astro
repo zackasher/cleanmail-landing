@@ -1,6 +1,6 @@
 ---
 import TldrBox from "../../components/TldrBox.astro";
-import { BLOG_SHORT_ANSWERS, TLDR_SHORT_ANSWER_LABEL } from "../../data/tldr";
+import { BLOG_SHORT_ANSWERS, TLDR_LABEL } from "../../data/tldr";
 import { pageTitle } from "../../page-title";
 import BaseLayout from "../../layouts/BaseLayout.astro";
 import CTA from "../../components/CTA.astro";
@@ -49,7 +49,7 @@ const faqSchema = hasFaqs ? {
     <p class="ip-eyebrow"><a href="/blog">Blog</a></p>
     <h1>{title}</h1>
     <p class="post-byline">By {isFounderPost ? <a href={AUTHOR_PATH} rel="author">{author}</a> : author} · {formatPostDate(date)}</p>
-    <TldrBox label={TLDR_SHORT_ANSWER_LABEL} summary={BLOG_SHORT_ANSWERS[post.slug]} />
+    <TldrBox label={TLDR_LABEL} summary={BLOG_SHORT_ANSWERS[post.slug]} />
     <div class="post-body"><Content /></div>
     {hasFaqs && (
       <div class="ip-section">
