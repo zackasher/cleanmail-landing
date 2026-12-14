@@ -17,6 +17,8 @@ export type FeaturePage = {
   title: string;
   eyebrow: string;
   headline: string;
+  // Set when the headline is shared with another page; the eyebrow becomes the unique H1.
+  seoHeading?: string;
   lede: string;
   tiles: FeatureTile[];
   steps: FeatureStep[];
@@ -36,6 +38,7 @@ export const FEATURE_PAGES: FeaturePage[] = [
     menuLabel: "Email",
     title: "School and Activity Email to Google Calendar",
     eyebrow: "Email to calendar",
+    seoHeading: "School and Activity Emails to Google Calendar, Automatically",
     headline: "Stop forwarding school and activity emails to another app. Cleanmail finds them in your Gmail.",
     lede: "Pick the school and activity senders once. Their dates go onto your Google Calendar, and one short digest sums up the rest by kid.",
     tiles: [

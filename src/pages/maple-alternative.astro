@@ -1,4 +1,6 @@
 ---
+import TldrBox from "../components/TldrBox.astro";
+import { PAGE_BOTTOM_LINES, TLDR_BOTTOM_LINE_LABEL } from "../data/tldr";
 import { pageTitle } from "../page-title";
 import BaseLayout from "../layouts/BaseLayout.astro";
 import CTA from "../components/CTA.astro";
@@ -51,6 +53,7 @@ const faqSchema = {
     <p class="ip-eyebrow">Leaving Maple?</p>
     <h1>Leaving Maple? Cleanmail handles your school email.</h1>
     <p class="ip-lede">Maple helped a lot of families keep the week straight, and it's closing on {MAPLE_SHUTDOWN_DATE}. If school and activity email was the part you leaned on, Cleanmail can pick that up.</p>
+    <TldrBox label={TLDR_BOTTOM_LINE_LABEL} summary={PAGE_BOTTOM_LINES["/maple-alternative"]} />
 
     <div class="ip-section">
       <h2>If school email was your favorite part of Maple</h2>

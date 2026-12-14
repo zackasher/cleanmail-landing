@@ -1,4 +1,6 @@
 ---
+import TldrBox from "../components/TldrBox.astro";
+import { PAGE_BOTTOM_LINES, TLDR_BOTTOM_LINE_LABEL } from "../data/tldr";
 import { imageSize } from "../data/image-sizes";
 import { pageTitle } from "../page-title";
 import BaseLayout from "../layouts/BaseLayout.astro";
@@ -29,6 +31,7 @@ import "../styles/info-page.css";
     <p class="ip-eyebrow">{SCHOOL_EMAIL_APPS_TITLE}</p>
     <h1>{SCHOOL_EMAIL_APPS_HEADING}</h1>
     <p class="ip-lede">{SCHOOL_EMAIL_APPS_INTRO}</p>
+    <TldrBox label={TLDR_BOTTOM_LINE_LABEL} summary={PAGE_BOTTOM_LINES["/school-email-apps-compared"]} />
 
     <article class="ours">
       <div class="ours-text">

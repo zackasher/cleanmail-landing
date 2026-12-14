@@ -21,8 +21,8 @@ const trialLine = `${TRIAL_DAYS} days free, then ${PRICE_MONTHLY} a month. ${TRI
   <section class="ip">
     <div class="sw-hero">
       <div class="sw-hero-text">
-        <p class="ip-eyebrow">{page.eyebrow}</p>
-        <h1>{page.headline}</h1>
+        {page.seoHeading ? <h1 class="ip-eyebrow">{page.seoHeading}</h1> : <p class="ip-eyebrow">{page.eyebrow}</p>}
+        {page.seoHeading ? <p class="ip-headline">{page.headline}</p> : <h1>{page.headline}</h1>}
         <p class="ip-lede">{page.lede}</p>
         {page.afterLede && <p class="ft-after-lede">{page.afterLede}</p>}
         <CTA />

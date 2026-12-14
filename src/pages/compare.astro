@@ -1,4 +1,6 @@
 ---
+import TldrBox from "../components/TldrBox.astro";
+import { PAGE_BOTTOM_LINES, TLDR_BOTTOM_LINE_LABEL } from "../data/tldr";
 import { imageSize } from "../data/image-sizes";
 import { pageTitle } from "../page-title";
 import BaseLayout from "../layouts/BaseLayout.astro";
@@ -106,6 +108,7 @@ import { SWITCHING_PAGES } from "../data/switching-from";
     <h1 class="title">Cleanmail vs Skylight vs Cozi</h1>
     <p class="ip-lede lede-lines wide"><span>Three family calendar apps, side by side.</span><span>If your family's schedule lives in school and activity email, Cleanmail is the only one of the three that reads Gmail for you.</span></p>
     <p class="byline">By {FOUNDER_NAME}, founder of Cleanmail · Updated {COMPETITOR_FACTS_CHECKED_ON}</p>
+    <TldrBox label={TLDR_BOTTOM_LINE_LABEL} summary={PAGE_BOTTOM_LINES["/compare"]} />
     <p class="cross-link">{SCHOOL_EMAIL_APPS_LINK_LEAD} <a href={SCHOOL_EMAIL_APPS_PATH}>{SCHOOL_EMAIL_APPS_LINK_LABEL}</a></p>
 
     <div class="ip-section">

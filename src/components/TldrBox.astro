@@ -1,0 +1,25 @@
+---
+import { TLDR_LINK_LABELS, type TldrSummary } from "../data/tldr";
+
+interface Props {
+  label: string;
+  summary?: TldrSummary;
+}
+
+const { label, summary } = Astro.props;
+---
+{summary && (
+  <aside class="tldr" aria-label={label}>
+    <p class="tldr-label">{label}</p>
+    <p class="tldr-text">{summary.text}</p>
+    <a class="tldr-link" href={summary.link}>{TLDR_LINK_LABELS[summary.link]} →</a>
+  </aside>
+)}
+
+<style>
+  .tldr{max-width:640px;margin:22px auto 6px;padding:16px 20px;background:rgba(74,111,227,.07);border:1px solid rgba(74,111,227,.18);border-radius:16px;text-align:left}
+  .tldr-label{margin:0 0 6px;text-transform:uppercase;letter-spacing:1.2px;font-size:12px;font-weight:600;color:var(--purple)}
+  .tldr-text{margin:0 0 8px;color:var(--ink);font-size:16px;line-height:1.55;text-wrap:pretty}
+  .tldr-link{font-size:15px;font-weight:500;color:var(--purple);text-decoration:none}
+  .tldr-link:hover{text-decoration:underline}
+</style>

@@ -5,7 +5,7 @@ import CTA from "../../components/CTA.astro";
 import PhoneFrame from "../../components/PhoneFrame.astro";
 import { ICON_PATHS } from "../../data-icons";
 import { PRICE_MONTHLY, TRIAL_DAYS, TRIAL_RENEWAL_LINE, HOUSEHOLD_SIZE, SWITCHING_FACTS_CHECKED_ON } from "../../config";
-import { SWITCHING_PAGES, SWITCHING_TRADEMARK_LINE, SWITCHING_OPENER_TAIL, type SwitchingPage } from "../../data/switching-from";
+import { SWITCHING_PAGES, SWITCHING_TRADEMARK_LINE, SWITCHING_HEADING_SUFFIX, SWITCHING_OPENER_TAIL, type SwitchingPage } from "../../data/switching-from";
 import "../../styles/info-page.css";
 
 export function getStaticPaths() {
@@ -32,8 +32,8 @@ const rowIcons = [ICON_PATHS.emailFast, ICON_PATHS.calendarCheck];
   <section class="ip">
     <div class="sw-hero">
       <div class="sw-hero-text">
-        <p class="ip-eyebrow">Switching from {page.name}</p>
-        <h1>{page.lede}</h1>
+        <h1 class="ip-eyebrow">Switching from {page.name} {SWITCHING_HEADING_SUFFIX}</h1>
+        <p class="ip-headline">{page.lede}</p>
         <p class="ip-lede">{page.doesWell} {SWITCHING_OPENER_TAIL}</p>
         <CTA />
       </div>
