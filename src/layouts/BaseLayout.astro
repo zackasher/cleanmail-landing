@@ -281,6 +281,8 @@ import { PRESS_NEWS_ARTICLE } from "../data/press";
     h1,h2,h3,.box-head,.price-per,.trial-terms{text-wrap:balance}
     /* Zack 12/14: subheads wrap to even lines, never a short last line. */
     .ip-lede,.ip-lede span,.lede,.ip-sub,.show-sub,.more-sub,.mobile-sub,.demo-sub,.cs-lede,.home-tagline,.ft-after-lede,.box-intro,.brand-sub,.byline,.post-byline{text-wrap:balance}
+    /* Zack 12/14: a subhead of 20 words or fewer sits on one line on a computer; longer ones wrap to even lines. */
+    @media (min-width:1000px){.ip-lede,.lede,.ip-sub,.show-sub,.more-sub,.demo-sub,.cs-lede,.home-tagline,.ft-after-lede,.box-intro{max-width:1080px !important}}
     p,li{text-wrap:pretty}
     :root{
       --purple:#4A6FE3; --orange:#E88C30; --green:#66EE78; --teal:#5dc4b8;
