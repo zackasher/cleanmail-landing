@@ -1,7 +1,13 @@
 ---
 import { PLAY_STORE_URL, PLAY_BADGE_IMAGE_PATH, PLAY_BADGE_IMAGE_WIDTH, PLAY_BADGE_IMAGE_HEIGHT, PLAY_BADGE_ALT } from "../config";
+
+interface Props {
+  href?: string;
+}
+
+const { href = PLAY_STORE_URL } = Astro.props;
 ---
-<a class="play-badge" href={PLAY_STORE_URL}>
+<a class="play-badge" href={href}>
   <img src={PLAY_BADGE_IMAGE_PATH} alt={PLAY_BADGE_ALT} width={PLAY_BADGE_IMAGE_WIDTH} height={PLAY_BADGE_IMAGE_HEIGHT} />
 </a>
 <style>

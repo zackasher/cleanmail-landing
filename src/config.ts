@@ -149,6 +149,9 @@ export const ANDROID_STORE_LIVE = true;
 // App Store campaign links: App Analytics counts installs by ct only when the provider token (pt) is present.
 export const APP_STORE_CAMPAIGN_BASE_URL = "https://apps.apple.com/app/apple-store/id6777857105";
 export const APP_STORE_PROVIDER_TOKEN = "128971225";
+// /meta: the Meta ad test (Zack 12/14). Each phone goes straight to its store with the campaign tag.
+export const META_CAMPAIGN_APP_STORE_URL = "https://apps.apple.com/app/apple-store/id6777857105?pt=128971225&ct=meta-dec-test&mt=8";
+export const META_CAMPAIGN_PLAY_STORE_URL = "https://play.google.com/store/apps/details?id=com.zackasher.cleanmail&referrer=utm_source%3Dmeta%26utm_campaign%3Ddec-test";
 export const CAMPAIGN_SOURCE_PARAM = "src";
 export const CAMPAIGN_SOURCE_PATTERN = "^[a-z0-9-]{1,40}$";
 export const ANDROID_COMING_SOON_MESSAGE = "Cleanmail for Android is coming soon. On an iPhone? You can get it today on the App Store.";
