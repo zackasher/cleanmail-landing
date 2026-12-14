@@ -8,6 +8,9 @@ export const HERO_BOX_POINTS = [
   { text: "Dates land on your shared Google Calendar automatically." },
   { text: "Summarizes only the senders you pick." },
 ];
+// Zack 12/14, his words: the "what is this?" line under the headline.
+export const HERO_PITCH_LEAD = "Less time sorting school emails. More time for family.";
+export const HERO_PITCH_BODY = "Cleanmail summarizes school and activity updates into one easy digest and automatically puts important events on your calendar.";
 export const HERO_TRIAL_LEAD = "Preview your digest before you pay.";
 // Real app screenshots of the test account (invented family), all already public on the site.
 // Same order as the app: Events (Month, List) to the left of Home (Digest), which shows first.

@@ -2,7 +2,7 @@
 import CTA from "./CTA.astro";
 import TrustLine from "./TrustLine.astro";
 import PhoneCarousel from "./PhoneCarousel.astro";
-import { HERO_BOX_HEADING_START, HERO_BOX_HEADING_END, HERO_BOX_POINTS, HERO_TRIAL_LEAD, HERO_PREVIEW_SLIDES, HERO_HEADING_SWAP_EVENT, HERO_HEADING_FADE_MS } from "../data/hero-copy";
+import { HERO_BOX_HEADING_START, HERO_BOX_HEADING_END, HERO_BOX_POINTS, HERO_TRIAL_LEAD, HERO_PITCH_LEAD, HERO_PITCH_BODY, HERO_PREVIEW_SLIDES, HERO_HEADING_SWAP_EVENT, HERO_HEADING_FADE_MS } from "../data/hero-copy";
 
 const initialHeadingWord = HERO_PREVIEW_SLIDES[HERO_PREVIEW_SLIDES.length - 1].headingWord;
 
@@ -16,6 +16,7 @@ import { PRESS_FEATURE } from "../data/press";
     <p class="brand-sub">{BRAND_SUBTITLE}</p>
     <span class="hero-rule" aria-hidden="true"></span>
     <h1>Get the schedule <span class="accent">out of your head.</span></h1>
+    <p class="hero-pitch"><span class="hero-pitch-lead">{HERO_PITCH_LEAD}</span> <span class="hero-pitch-body">{HERO_PITCH_BODY}</span></p>
     <div class="hero-split">
     <div class="hero-copy">
       <div class="box-intro">
@@ -69,6 +70,9 @@ import { PRESS_FEATURE } from "../data/press";
   /* Sized from the logo so it scales with it; 8 px under the wordmark, since the logo's last 53/900 is empty. Normal letter spacing. */
   .hero-inner{--logo-width:clamp(165px,22.5vw,232px)}
   .brand-sub{margin:calc(8px - var(--logo-width) * 53 / 900) 0 22px;font-size:calc(var(--logo-width) * 0.11);line-height:1.15;font-weight:300;color:#a9afbd}
+  .hero-pitch{position:relative;z-index:5;width:max-content;max-width:min(1200px,calc(100vw - 40px));left:50%;transform:translateX(-50%);margin:14px 0 0;text-align:center;color:var(--ink);font-size:clamp(16px,1.7vw,18.5px);line-height:1.5}
+  .hero-pitch span{display:block;text-wrap:balance}
+  .hero-pitch-lead{font-weight:600;color:var(--navy);font-size:1.08em;margin-bottom:4px}
   .hero-rule{position:relative;z-index:5;display:block;width:72px;height:2px;margin:0 auto 24px;border-radius:1px;background:var(--orange)}
   .tm{position:absolute;top:5%;left:100%;margin-left:3px;font-size:clamp(12px,1.5vw,17px);color:var(--muted);font-weight:400;line-height:1}
   h1{font-size:clamp(30px,4.6vw,50px);font-weight:400;line-height:1.1;letter-spacing:-1.2px;color:var(--navy)}
