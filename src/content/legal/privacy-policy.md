@@ -1,6 +1,6 @@
 # Privacy Policy
 
-**Last updated:** December 13, 2026
+**Last updated:** December 14, 2026
 
 Calibrate LLC ("we," "our," or "us") operates Cleanmail, an AI-powered email digest service available on iOS and Android, and on the web at app.cleanmailapp.com. This Privacy Policy explains what information we collect, how we use it, and the choices you have. By using Cleanmail, you agree to the practices described here.
 
@@ -172,6 +172,8 @@ If you joined someone else's shared digest, you have no setup of your own to kee
 **If you never subscribe:** if you sign in and set up Cleanmail but never start a subscription or free trial, we may delete your account and everything set up in it after 90 days without use. This works the same way as deleting everything now yourself, including revoking our access to your Google account; there is no 3-day hold.
 
 **If your free trial or subscription ends:** if your free trial or subscription has ended and you do not use Cleanmail for 12 months, we may delete your account the same way. We never delete an account while its App Store or Google Play subscription is still active.
+
+**If a parent has not approved Cleanmail, or withdraws approval:** your account is paused. We stop reading your email and sending notifications, and keep your data for 90 days in case approval is given. If it is not given by then, we delete your account the same way as if you deleted it yourself. If your app store reports you are under 13, we delete your account right away.
 
 **What we keep after deletion:**
 - If your account ever received a free first digest, we keep a hashed (one-way scrambled) copy of your Google account's email address, so the same address does not get a second free first digest. We use it for nothing else.
