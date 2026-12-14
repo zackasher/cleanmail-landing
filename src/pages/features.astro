@@ -1,4 +1,6 @@
 ---
+import TldrBox from "../components/TldrBox.astro";
+import { PAGE_BOTTOM_LINES, TLDR_LABEL } from "../data/tldr";
 import { imageSize } from "../data/image-sizes";
 import { pageTitle } from "../page-title";
 import BaseLayout from "../layouts/BaseLayout.astro";
@@ -12,6 +14,7 @@ import VoiceBars from "../components/VoiceBars.astro";
     <p class="eyebrow">Features</p>
     <h1 class="show-title">Just what you <span class="pop">need</span>. Nothing you don't.</h1>
     <p class="show-sub">No feature dump. Here is the short list of things Cleanmail&trade; does, and does well.</p>
+    <div class="show-tldr"><TldrBox label={TLDR_LABEL} summary={PAGE_BOTTOM_LINES["/features"]} /></div>
 
     <div class="sec">
       <svg class="sec-shield" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.4l8 3v5.6c0 5.3-3.4 8.9-8 10.5-4.6-1.6-8-5.2-8-10.5V5.4l8-3z" fill="currentColor"/><rect x="9" y="11.2" width="6" height="5.2" rx="1.1" fill="#fff"/><path d="M10.3 11.2V9.8a1.7 1.7 0 013.4 0v1.4" fill="none" stroke="#fff" stroke-width="1.5" stroke-linecap="round"/></svg>
@@ -110,7 +113,8 @@ import VoiceBars from "../components/VoiceBars.astro";
   .features-show{max-width:960px;margin:0 auto;padding:54px 24px 96px}
   .features-show .eyebrow{text-align:center;text-transform:uppercase;letter-spacing:1.5px;font-size:12.5px;font-weight:600;color:var(--purple);margin:0 0 14px}
   .show-title{text-align:center;font-size:clamp(26px,3.6vw,40px);font-weight:400;letter-spacing:-1px;color:var(--navy);margin:14px 0 10px}
-  .show-sub{text-align:center;color:var(--muted);font-size:16.5px;line-height:1.55;margin:0 auto 48px;max-width:560px}
+  .show-sub{text-align:center;color:var(--muted);font-size:16.5px;line-height:1.55;margin:0 auto;max-width:560px}
+  .show-tldr{margin-bottom:48px}
   .pop{color:var(--orange)}
 
   .sec{text-align:center;background:linear-gradient(135deg,rgba(74,111,227,.08),rgba(93,196,184,.10));border:1px solid var(--line);border-radius:24px;padding:34px 28px 30px;margin-bottom:56px}

@@ -22,6 +22,14 @@ export interface TldrSummary {
 }
 
 export const PAGE_BOTTOM_LINES: Record<string, TldrSummary> = {
+  "/how-it-works": {
+    text: "Take the 10 minutes to set it up once and see a sample digest before you pay. Making your life easier is worth that little bit of effort.",
+    link: GET_PATH,
+  },
+  "/features": {
+    text: "Cleanmail sorts your school and activity email into one digest by person and adds the events to your Google Calendar automatically. Everyone at home shares it, and you can add anything else by voice or by snapping a photo of a flyer.",
+    link: GET_PATH,
+  },
   "/maple-alternative": {
     text: "Maple shuts down on December 31, 2026, and its data is deleted after that date. If school and activity email was the part you leaned on, Cleanmail picks up that job and puts the dates on your Google Calendar. Set it up before the shutdown so nothing falls through the gap.",
     link: GET_PATH,

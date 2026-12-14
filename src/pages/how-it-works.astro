@@ -1,4 +1,6 @@
 ---
+import TldrBox from "../components/TldrBox.astro";
+import { PAGE_BOTTOM_LINES, TLDR_LABEL } from "../data/tldr";
 import { imageSize } from "../data/image-sizes";
 import { pageTitle } from "../page-title";
 import BaseLayout from "../layouts/BaseLayout.astro";
@@ -84,6 +86,7 @@ const newWay = [
     <p class="eyebrow">How it works</p>
     <h1>Set it up once. See it before you pay.</h1>
     <p class="lede">Tell Cleanmail who and what matters, pick the senders, and watch a preview of your digest build from your own email. You see what it found before you choose a plan. Then it runs on its own.</p>
+    <TldrBox label={TLDR_LABEL} summary={PAGE_BOTTOM_LINES["/how-it-works"]} />
 
     <div class="steps">
       {setupSteps.map((step, index) => (
