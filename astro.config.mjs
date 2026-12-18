@@ -40,11 +40,13 @@ function readPageImages(pageUrl) {
 }
 
 // https://astro.build/config
+import aiAssets from './src/integrations/ai-assets.mjs';
+
 export default defineConfig({
   site: SITE_URL,
   trailingSlash: 'never',
   build: { format: 'file', inlineStylesheets: 'always' },
-  integrations: [sitemap({ filter: (page) => !/\/(coming-soon|checkout-success|checkout-cancel|portal-return|r|get|meta|(terms|privacy)\/\d{4}-\d{2}-\d{2}(-early)?)$/.test(page),
+  integrations: [aiAssets(SITE_URL), sitemap({ filter: (page) => !/\/(coming-soon|checkout-success|checkout-cancel|portal-return|r|get|meta|(terms|privacy)\/\d{4}-\d{2}-\d{2}(-early)?)$/.test(page),
     serialize(item) {
       const lastModified = postLastModifiedByUrl.get(item.url.replace(/\/$/, ''));
       const images = readPageImages(item.url);
