@@ -34,7 +34,7 @@ function decodeEntities(text) {
   return text.replace(/&(amp|#39|quot|lt|gt);/g, (entity) => HTML_ENTITIES[entity]);
 }
 const CATEGORY_RULES = [
-  [/^\/(logo|icon)/, 'logo'],
+  [/^\/(logo|icon|cleanmail-logo)/, 'logo'],
   [/^\/(favicon|apple-touch-icon)/, 'icon'],
   [/^\/og/, 'social-share'],
   [/badge/, 'store-badge'],
