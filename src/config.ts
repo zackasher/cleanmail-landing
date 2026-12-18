@@ -6,11 +6,8 @@ export const APP_STORE_URL = `https://apps.apple.com/app/id${APP_STORE_APP_ID}`;
 export const PRICE_MONTHLY = "$4.99";
 export const PRICE_YEARLY = "$39.99";
 export const PRICE_YEARLY_PER_MONTH = "$3.33";
-// Price-drop strip (Counsel 12/8). The crossed-out "was" prices may show only through PRICE_DROP_WAS_LAST_DAY: after 30 days at the new price, $6.99 is no longer a fair "was" price under the EU 30-day rule. The plain strip then runs through PRICE_DROP_STRIP_LAST_DAY and hides itself. Days are Central time. No "sale", "limited time" or countdown: the cut is permanent.
-export const PRICE_DROP_OLD_MONTHLY = "$6.99";
-export const PRICE_DROP_OLD_YEARLY = "$68.99";
+// Price-drop strip (Counsel 12/8; plain wording only since Zack 12/18, because AI tools read a crossed-out "was" price as the current one). It runs through PRICE_DROP_STRIP_LAST_DAY and hides itself. Days are Central time. No "sale", "limited time" or countdown: the cut is permanent.
 export const PRICE_DROP_LEAD = "New lower price:";
-export const PRICE_DROP_WAS_LAST_DAY = "2027-01-07";
 export const PRICE_DROP_STRIP_LAST_DAY = "2027-01-30";
 export const PRICE_DROP_TIME_ZONE = "America/Chicago";
 export const TRIAL_DAYS = 14;
