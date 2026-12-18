@@ -7,6 +7,8 @@ import { BLOG_SLUG_SCHOOL_EVENTS_CALENDAR, BLOG_SLUG_SPORTS_SCHEDULE_CALENDAR } 
 import Mark from "../components/Mark.astro";
 import SyncDiagram from "../components/SyncDiagram.astro";
 import { ICON_PATHS } from "../data-icons";
+import TldrBox from "../components/TldrBox.astro";
+import { PAGE_BOTTOM_LINES, TLDR_LABEL } from "../data/tldr";
 import "../styles/info-page.css";
 
 const synced = ["Title", "Date", "Time", "Location", "Deletes", "Restores"];
@@ -48,6 +50,7 @@ const faqSchema = {
     <p class="ip-eyebrow">Google Calendar sync</p>
     <h1 class="one-line">Dedicated two-way Google Calendar sync.</h1>
     <p class="ip-lede lede-lines"><span>The dates from your school and activity email land on your Google Calendar.</span><span>Change it there, and Cleanmail changes too.</span></p>
+    <TldrBox label={TLDR_LABEL} summary={PAGE_BOTTOM_LINES["/google-calendar-sync"]} />
 
 
     <div class="ip-section">

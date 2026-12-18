@@ -22,6 +22,10 @@ export interface TldrSummary {
 }
 
 export const PAGE_BOTTOM_LINES: Record<string, TldrSummary> = {
+  "/google-calendar-sync": {
+    text: "Yes, Cleanmail works with Google Calendar. It puts the dates from your school and activity email on your Google Calendar automatically, and when you change or delete an event in Google, Cleanmail changes too.",
+    link: GET_PATH,
+  },
   "/how-it-works": {
     text: "Take the 10 minutes to set it up once and see a sample digest before you pay. Making your life easier is worth that little bit of effort.",
     link: GET_PATH,
