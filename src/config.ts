@@ -184,4 +184,8 @@ export const DEFAULT_SHARE_IMAGE_PATH = "/og-family-inbox.png";
 export const DEFAULT_SHARE_IMAGE_ALT = "Get the schedule out of your head. Cleanmail: Family Inbox, with two iPhones showing a digest sorted by kid and the family calendar.";
 export const SCHEMA_SCREENSHOT_URLS = [`${SITE_ORIGIN}/cleanmail-digest-sorted-by-kid.png`, `${SITE_ORIGIN}/cleanmail-family-calendar-month.webp`];
 export const LOGO_ALT = APP_STORE_NAME;
+// The white-background logo is shown on every page so image search ties it to the brand (Zack 12/18).
+export const BRAND_LOGO_PATH = "/cleanmail-logo.png";
+export const BRAND_LOGO_ALT = `${APP_STORE_NAME} logo`;
+export const FOOTER_LOGO_DISPLAY_SIZE = 56;
 export const BLOG_SHARE_IMAGE_DIRECTORY = "/og/blog";

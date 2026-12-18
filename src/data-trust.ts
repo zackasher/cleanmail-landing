@@ -1,7 +1,7 @@
 // Same promises as the app's welcome screen (constants/welcomeScreen.ts). Keep the two in step.
 // Octicons 24px paths, to match the icons the app draws.
 export const TRUST_HEADING = "Here's the deal";
-export const TRUST_SCENE_ALT = "A house on a hill with a mailbox and a path leading home";
+export const TRUST_SCENE_ALT = "Cleanmail app: a house on a hill with a mailbox and a path leading home";
 
 export const TRUST_ROWS = [
   {

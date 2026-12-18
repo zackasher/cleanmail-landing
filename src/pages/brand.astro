@@ -1,0 +1,35 @@
+---
+import BaseLayout from "../layouts/BaseLayout.astro";
+import { pageTitle } from "../page-title";
+import { BRAND_ASSET_GROUPS, BRAND_DOWNLOAD_LABEL, BRAND_PAGE_HEADING, BRAND_PAGE_LEDE, BRAND_PAGE_TITLE } from "../data/brand-assets";
+import "../styles/info-page.css";
+---
+<BaseLayout title={pageTitle(BRAND_PAGE_TITLE)} description={BRAND_PAGE_LEDE}>
+  <section class="ip">
+    <h1>{BRAND_PAGE_HEADING}</h1>
+    <p class="ip-lede">{BRAND_PAGE_LEDE}</p>
+    {BRAND_ASSET_GROUPS.map((group) => (
+      <section class="brand-group">
+        <h2>{group.heading}</h2>
+        <div class="brand-grid">
+          {group.assets.map((asset) => (
+            <figure class="brand-item">
+              <a href={asset.src}><img src={asset.src} alt={asset.caption} width={asset.width} height={asset.height} loading="lazy" decoding="async" /></a>
+              <figcaption>{asset.caption}<br /><a href={asset.src}>{BRAND_DOWNLOAD_LABEL}</a> · {asset.width} × {asset.height}</figcaption>
+            </figure>
+          ))}
+        </div>
+      </section>
+    ))}
+  </section>
+</BaseLayout>
+
+<style>
+  .brand-group{max-width:980px;margin:40px auto 0;padding:0 20px}
+  .brand-group h2{text-align:center}
+  .brand-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:24px;margin-top:20px}
+  .brand-item{margin:0;text-align:center}
+  .brand-item img{width:100%;height:auto;max-height:360px;object-fit:contain;background:#fff;border:1px solid var(--line);border-radius:16px;padding:12px}
+  .brand-item figcaption{font-size:14px;color:var(--muted);margin-top:8px;line-height:1.5}
+  .brand-item figcaption a{color:var(--purple)}
+</style>
