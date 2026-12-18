@@ -12,6 +12,14 @@ faqs:
     a: "Cozi offers read-only integration with Google, Outlook and Apple Calendar, using a separate feed in each direction. Cozi says Google can take up to 48 hours to pick up changes from Cozi."
   - q: "Can FamilyWall add events from email?"
     a: "Yes, with Premium. FamilyWall's Magic Import creates an event when you forward an email to your family's FamilyWall address. Cleanmail takes a different approach: it connects to Gmail read-only and finds the dates in mail from the senders you pick, with no forwarding."
+  - q: "Which has a better meal planner and grocery list, Cozi or FamilyWall?"
+    a: "Both have recipes and shopping lists. FamilyWall's meal planner needs Premium, which also adds a quick grocery list and grocery list export. Cozi Max adds an AI meal planner that builds plans around your preferences and schedule."
+  - q: "Is FamilyWall worth it?"
+    a: "FamilyWall's free plan covers the shared calendar, lists and recipe box. Premium, at $7.99 a month or $44.99 a year on its website, is worth it if you want the meal planner, a weekly timetable for activities, or sync with Google, Outlook or Apple calendars."
+  - q: "Which works better for teens' after-school activities?"
+    a: "FamilyWall Premium adds a timetable for repeating weekly activities and syncs with Google, Outlook and Apple calendars. Cozi keeps everyone on one color-coded calendar. If the activity dates come by email, Cleanmail adds them to Google Calendar for you."
+  - q: "What are good alternatives to Cozi?"
+    a: "FamilyWall, TimeTree, Skylight and Google Calendar are the common ones. If most of your family's dates arrive in school and activity email, Cleanmail fills your Google Calendar from those emails, so nobody has to type them in."
 ---
 
 You've narrowed it down to two family organizer apps, and both promise to get the whole house on one calendar. Cozi has been around forever. FamilyWall does a little of everything. You just want to know which one to download before the next permission slip disappears.

@@ -5,6 +5,8 @@ import BaseLayout from "../layouts/BaseLayout.astro";
 import CTA from "../components/CTA.astro";
 import PhoneFrame from "../components/PhoneFrame.astro";
 import { PRICE_MONTHLY, PRICE_YEARLY, PRICE_YEARLY_PER_MONTH, TRIAL_DAYS, TRIAL_TERMS, HOUSEHOLD_SIZE } from "../config";
+import TldrBox from "../components/TldrBox.astro";
+import { PAGE_BOTTOM_LINES, TLDR_LABEL, FAMILY_CALENDAR_SEO_TITLE } from "../data/tldr";
 import "../styles/info-page.css";
 
 const phones = [
@@ -24,13 +26,14 @@ const features = [
 
 ---
 <BaseLayout
-  title={pageTitle("Family Calendar App for Gmail")}
+  title={pageTitle(FAMILY_CALENDAR_SEO_TITLE)}
   description={`A family calendar app for iPhone and Android that writes itself from school and activity email. ${TRIAL_DAYS} days free, then ${PRICE_MONTHLY}/month or ${PRICE_YEARLY}/year, renewing until you cancel.`}
  hideFooterAppLink={true}>
   <section class="ip">
     <p class="ip-eyebrow">Family calendar app</p>
     <h1>The family calendar that writes itself from your inbox.</h1>
     <p class="ip-lede">The dates from the school, camp, and sports email you pick land on one family calendar, sorted by kid and kept in dedicated two-way sync with Google Calendar.</p>
+    <TldrBox label={TLDR_LABEL} summary={PAGE_BOTTOM_LINES["/family-calendar-app"]} />
 
     <div class="phones">
       {phones.map((item) => (

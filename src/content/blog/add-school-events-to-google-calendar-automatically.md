@@ -1,6 +1,6 @@
 ---
 title: "How to Add a School Calendar to Google Calendar Automatically"
-seoTitle: "Add school events to Google Calendar automatically"
+seoTitle: "How to Add a School Calendar to Google Calendar (Automatically)"
 description: "Get your school calendar onto Google Calendar tonight. Subscribe to the school's link, then catch the picture days and moved practices that only come by email."
 date: "2026-10-12"
 updated: "2026-11-09"
@@ -13,6 +13,12 @@ faqs:
     a: "Ask the school for its public calendar link. Then open Google Calendar on a computer, click the plus next to Other calendars, choose From URL, paste the link, and click Add calendar. Google only lets you subscribe this way from a computer browser, not the phone app."
   - q: "Is there an app that puts dates from school emails on Google Calendar?"
     a: "Yes. Cleanmail is an app for iPhone and Android that connects to Gmail read-only, sums up mail from the school, camp, and sports senders you pick in a digest sorted by kid, and puts the dates it finds on your Google Calendar."
+  - q: "How do I add a school calendar to Google Calendar on my phone?"
+    a: "The Google Calendar phone app cannot add a calendar from a link. Open calendar.google.com in a browser, choose Other calendars, then + and From URL, and paste the school's calendar link. It then shows up on your phone too."
+  - q: "Why isn't the school calendar showing in the Google Calendar app?"
+    a: "In the app, open Settings, tap the school calendar under your account and turn on Sync. On an iPhone using Apple Calendar, go to google.com/calendar/syncselect and tick the school calendar."
+  - q: "How do I add school events that only come by email?"
+    a: "A subscribed calendar only has the official dates. Picture days, early dismissals and moved practices that arrive by email need to be added by hand, or by an app like Cleanmail that reads those emails and adds the dates for you."
 ---
 
 It's Sunday night. I'm on the couch with my phone, scrolling through the week's school and activity mail. The newsletter has picture day buried in paragraph four. The soccer coach moved Thursday's practice. The PTA sent a flyer as a PDF, and somewhere inside it is a date I definitely need.

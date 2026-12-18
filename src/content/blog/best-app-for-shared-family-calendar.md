@@ -1,5 +1,6 @@
 ---
 title: "Best App for Shared Family Calendar, by Device Mix"
+seoTitle: "Best Shared Calendar App for Families (by Phone Type)"
 description: "The best shared family calendar app for all-iPhone, all-Android and mixed households, how to set each one up, and what a shared calendar still won't do."
 date: "2026-11-06"
 updated: "2026-11-09"
@@ -14,6 +15,10 @@ faqs:
     a: "You can type them in, or use an app that reads school email for you. Cleanmail's digest summarizes only the senders you pick in Gmail, sorts what matters by kid and puts the dates on a calendar your household shares, with Google Calendar sync. If you get one or two school emails a week, typing them in works fine."
   - q: "Why am I not getting alerts when my partner adds an event?"
     a: "On iPhone, check Settings, Notifications, Calendar and make sure alerts for shared calendar changes are on. In Google Calendar, check that calendar's notification settings on each person's phone. Sync can also take a few minutes, so a missing event may just be delayed."
+  - q: "What is the best shared calendar app for parents?"
+    a: "For most parents it is the calendar their phones already use: Apple's calendar if everyone has an iPhone, Google Calendar for Android or mixed homes. Both are free. Add an app on top only for what they cannot do, like pulling dates out of school email."
+  - q: "Is there a free shared family calendar?"
+    a: "Yes. Google Calendar and Apple's calendar are both free and let you share one calendar with everyone at home, with each person able to add and edit events."
 ---
 
 The best app for a shared family calendar depends on your devices. All-iPhone households should use Apple Calendar with iCloud and Family Sharing. All-Android households should use a shared Google Calendar. Mixed households should run Google Calendar as the hub. This guide walks through setup for each, then gets to the real bottleneck: the dates that live in school and sports email and never make it onto any calendar on their own.

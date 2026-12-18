@@ -21,7 +21,17 @@ export interface TldrSummary {
   link: string;
 }
 
+export const FAMILY_CALENDAR_SEO_TITLE = "Shared Family Calendar App That Fills Itself from Email";
+
 export const PAGE_BOTTOM_LINES: Record<string, TldrSummary> = {
+  "/family-calendar-app": {
+    text: "Yes, there is a family calendar everyone at home can share that fills itself in. Cleanmail is a shared family calendar app for iPhone and Android: it reads the school and activity email you pick, puts the dates on one calendar sorted by kid, and syncs with Google Calendar. Up to 4 people at home share one plan, you included.",
+    link: "/pricing",
+  },
+  "/switching-from/cozi": {
+    text: "Looking for a Cozi alternative? Cozi is great for lists and meal plans, but school and activity dates still have to be typed in or forwarded. Cleanmail reads those emails in your Gmail, puts the dates on your Google Calendar and sorts them by kid, with nothing to forward.",
+    link: "/get",
+  },
   "/google-calendar-sync": {
     text: "Yes, Cleanmail works with Google Calendar. It puts the dates from your school and activity email on your Google Calendar automatically, and when you change or delete an event in Google, Cleanmail changes too.",
     link: GET_PATH,

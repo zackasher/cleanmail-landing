@@ -8,6 +8,8 @@ export type SwitchingScreenshot = { src: string; width: number; height: number; 
 export type SwitchingPage = {
   slug: string;
   name: string;
+  // Set when people search for this rival by another phrase, like "Cozi alternative".
+  seoTitle?: string;
   lede: string;
   doesWell: string;
   rows: SwitchingRow[];
@@ -30,6 +32,7 @@ export const SWITCHING_PAGES: SwitchingPage[] = [
   {
     slug: "cozi",
     name: "Cozi",
+    seoTitle: "Cozi Alternative for Families Whose Schedule Comes by Email",
     lede: "Stop forwarding school and activity emails to another app. Cleanmail finds them in your Gmail.",
     doesWell: "Cozi is great for lists, meals and a shared calendar.",
     rows: [

@@ -1,4 +1,6 @@
 ---
+import TldrBox from "../../components/TldrBox.astro";
+import { PAGE_BOTTOM_LINES, TLDR_LABEL } from "../../data/tldr";
 import { pageTitle } from "../../page-title";
 import BaseLayout from "../../layouts/BaseLayout.astro";
 import CTA from "../../components/CTA.astro";
@@ -26,7 +28,7 @@ const steps = [
 const rowIcons = [ICON_PATHS.emailFast, ICON_PATHS.calendarCheck];
 ---
 <BaseLayout
-  title={pageTitle(`Switching from ${page.name}`)}
+  title={pageTitle(page.seoTitle ?? `Switching from ${page.name}`)}
   description={`Switching from ${page.name}? ${page.lede}`}
   hideFooterAppLink={true}>
   <section class="ip">
@@ -35,6 +37,7 @@ const rowIcons = [ICON_PATHS.emailFast, ICON_PATHS.calendarCheck];
         <h1 class="ip-eyebrow">Switching from {page.name} {SWITCHING_HEADING_SUFFIX}</h1>
         <p class="ip-headline">{page.lede}</p>
         <p class="ip-lede">{page.doesWell} {SWITCHING_OPENER_TAIL}</p>
+        <TldrBox label={TLDR_LABEL} summary={PAGE_BOTTOM_LINES[`/switching-from/${page.slug}`]} />
         <CTA />
       </div>
       <div class="sw-hero-phone">
