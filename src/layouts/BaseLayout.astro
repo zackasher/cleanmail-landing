@@ -47,6 +47,7 @@ const pageSchema = hasOwnPageSchema ? undefined : {
   "headline": title,
   "description": description,
   "image": new URL(image, SITE_ORIGIN).href,
+  "primaryImageOfPage": { "@type": "ImageObject", "url": new URL(image, SITE_ORIGIN).href, "caption": imageAlt },
   "isPartOf": { "@id": SCHEMA_WEBSITE_ID },
   "publisher": { "@id": SCHEMA_ORGANIZATION_ID },
 };
