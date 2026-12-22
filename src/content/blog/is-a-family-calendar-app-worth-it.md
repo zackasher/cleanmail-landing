@@ -73,7 +73,7 @@ If you try an app that reads school and activity email, check these before you h
 
 I built Cleanmail after my own family hit option 2's wall. We had five different school apps, three inboxes and fifty messages a day, and I missed picture day anyway.
 
-With Cleanmail, you pick the school, sports and activity senders in Gmail. Cleanmail turns them into one short digest, sorted by kid, that summarizes only those senders, and puts the dates on a calendar everyone at home shares. It's read-only, and your information is never sold.
+With Cleanmail, you pick the school, sports and activity senders in Gmail. Cleanmail turns them into one short digest, sorted by kid, that summarizes only those senders, and puts the dates on a calendar everyone at home shares. It's read-only, and your email is never sold.
 
 Setup is quick and easy, and you see a preview of your digest before you choose a plan. Then it's 14 days free. After that, one parent pays $4.99 a month or $39.99 a year, renewing automatically until you cancel, and up to 4 people at home share one plan, you included. It works on iPhone and Android, with Gmail and Google Calendar.
 
