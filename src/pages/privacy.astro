@@ -14,7 +14,7 @@ const privacyBeforeNotice = privacyHtml.slice(0, dateLineEnd);
 const privacyAfterNotice = privacyHtml.slice(dateLineEnd);
 ---
 
-<LegalLayout title={pageTitle("Privacy Policy")} description="How Cleanmail handles your data: read-only Gmail access, a digest that summarizes only the senders you pick, never sold, and how to delete your account.">
+<LegalLayout title={pageTitle("Privacy Policy")} description="How Cleanmail handles your data: read-only Gmail access, a digest that summarizes only the senders you pick, your email is never sold, and how to delete your account.">
   <Fragment set:html={privacyBeforeNotice} />
   <p class="privacy-version-notice">{CURRENT_PRIVACY_NOTICE}{archivesNewestFirst.map((archive, index) => <>{index === 0 ? " " : index === lastArchiveIndex ? " and " : ", "}{archive.label} (<a href={archive.path}>{archive.path}</a>)</>)}.</p>
   <Fragment set:html={privacyAfterNotice} />
