@@ -83,7 +83,7 @@ We use your information solely to provide and improve Cleanmail:
 - Understand where people get stuck during setup, so we can make it easier.
 - Count how many people use the app.
 
-We do not sell, rent, or share your personal information with third parties for marketing purposes.
+We do not sell or rent your personal information. We share it for advertising only in the ways Sections 1 and 8 describe: ad measurement in the Android app if you agree to it, and the Reddit and Meta pixels on our website if you accept them. We never share your emails, your digests, your events or anything about your children for advertising.
 
 ---
 
