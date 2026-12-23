@@ -6,6 +6,7 @@ Cleanmail is an iPhone and Android app for parents. It connects to Gmail read-on
 
 - App Store: https://apps.apple.com/app/id6777857105
 - Google Play: https://play.google.com/store/apps/details?id=com.zackasher.cleanmail
+- iPhone Duo: Cleanmail has its own layouts for the Duo, closed, open or sideways; sideways shows the calendar and the digest side by side.
 - On the web for existing accounts: https://app.cleanmailapp.com
 - Price: 14 days free, then $4.99 a month or $39.99 a year. Renews automatically until you cancel. One plan covers a household of up to 4 people.
 - Pricing in plain text: https://cleanmailapp.com/pricing.md

@@ -2,6 +2,7 @@
 import TldrBox from "../components/TldrBox.astro";
 import { PAGE_BOTTOM_LINES, TLDR_LABEL } from "../data/tldr";
 import { imageSize } from "../data/image-sizes";
+import { IPHONE_DUO_ANCHOR, IPHONE_DUO_IMAGE, IPHONE_DUO_IMAGE_ALT } from "../data/iphone-duo";
 import { pageTitle } from "../page-title";
 import BaseLayout from "../layouts/BaseLayout.astro";
 import PhoneFrame from "../components/PhoneFrame.astro";
@@ -53,6 +54,14 @@ import VoiceBars from "../components/VoiceBars.astro";
       <h2 class="mq-title">Sorted by <span class="pop">person</span>, not by sender.</h2>
       <p class="mq-body">Cleanmail sorts the school, camp, and activity mail by the people you care about, then breaks each thread into short, plain-language snippets. Everyone at home sees the same week at a glance, without reading a single full email. And your calendar stays yours: keep it private inside Cleanmail, or share it with your household so everyone sees the same schedule.</p>
       <img class="mq-shot" src="/cleanmail-digest-by-person.webp" {...imageSize("/cleanmail-digest-by-person.webp")} alt="A Cleanmail digest sorted by person, with a school festival, a moved soccer practice and a quiet camp" />
+    </div>
+
+    <div class="duo" id={IPHONE_DUO_ANCHOR}>
+      <div class="duo-text">
+        <h2 class="duo-title">Open your phone. Close your inbox.</h2>
+        <p class="duo-body">Cleanmail is made for iPhone Duo. Turn it sideways and your family schedule sits on one side, with the emails that built it on the other. Fold it shut and it all fits on the front screen.</p>
+      </div>
+      <img class="duo-shot" src={IPHONE_DUO_IMAGE} {...imageSize(IPHONE_DUO_IMAGE)} loading="lazy" alt={IPHONE_DUO_IMAGE_ALT} />
     </div>
 
     <div class="scroller-wrap">
@@ -110,6 +119,11 @@ import VoiceBars from "../components/VoiceBars.astro";
 </script>
 
 <style>
+  .duo{scroll-margin-top:90px;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.6fr);gap:36px;align-items:center;margin:0 0 64px}
+  .duo-title{font-size:clamp(22px,2.8vw,30px);font-weight:500;letter-spacing:-.5px;color:var(--navy);margin:0 0 12px;text-wrap:balance}
+  .duo-body{font-size:16px;line-height:1.65;color:var(--ink);margin:0;text-wrap:pretty}
+  .duo-shot{display:block;width:100%;height:auto}
+  @media (max-width:760px){.duo{grid-template-columns:1fr;gap:22px;text-align:center}}
   .features-show{max-width:960px;margin:0 auto;padding:54px 24px 96px}
   .features-show .eyebrow{text-align:center;text-transform:uppercase;letter-spacing:1.5px;font-size:12.5px;font-weight:600;color:var(--purple);margin:0 0 14px}
   .show-title{text-align:center;font-size:clamp(26px,3.6vw,40px);font-weight:400;letter-spacing:-1px;color:var(--navy);margin:14px 0 10px}

@@ -10,6 +10,7 @@ const IMAGE_SIZES: Record<string, ImageSize> = {
   "/iphone-frame.webp": { width: 322, height: 674 },
   "/cleanmail-school-email-digest.webp": { width: 720, height: 1561 },
   "/cleanmail-digest-by-person.webp": { width: 520, height: 1127 },
+  "/cleanmail-iphone-duo-open.webp": { width: 1400, height: 1003 },
   "/cleanmail-welcome-screen.webp": { width: 720, height: 1561 },
   "/cleanmail-setup-family.webp": { width: 720, height: 1561 },
   "/cleanmail-setup-activities.webp": { width: 720, height: 1561 },
