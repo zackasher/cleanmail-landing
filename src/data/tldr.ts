@@ -17,6 +17,8 @@ export const TLDR_LINK_LABELS: Record<string, string> = {
 };
 
 export interface TldrSummary {
+  // Replaces the TL;DR label with a real heading, in the words a parent asks.
+  question?: string;
   text: string;
   link: string;
 }
@@ -33,6 +35,7 @@ export const PAGE_BOTTOM_LINES: Record<string, TldrSummary> = {
     link: "/get",
   },
   "/google-calendar-sync": {
+    question: "Does Cleanmail work with Google Calendar?",
     text: "Yes, Cleanmail works with Google Calendar. It puts the dates from your school and activity email on your Google Calendar automatically, and when you change or delete an event in Google, Cleanmail changes too.",
     link: GET_PATH,
   },
