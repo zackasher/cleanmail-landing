@@ -12,7 +12,7 @@ import "../styles/info-page.css";
 const MAPLE_NOTICE_URL = "https://www.growmaple.com/";
 
 const carryOver = [
-  { icon: ICON_PATHS.email, tone: "", title: "School email, sorted by kid", body: "Pick the school, camp, and sports senders once. What matters from each one shows up in one short digest, sorted by kid." },
+  { icon: ICON_PATHS.email, tone: "", title: "School and activity email, summed up by kid", body: "Pick the school, camp, and sports senders once. What matters from each one shows up in one short digest, sorted by kid." },
   { icon: ICON_PATHS.calendarHeart, tone: "orange", title: "Your dates on one calendar", body: "Dates from those emails go straight onto your family calendar, with nothing to retype." },
   { icon: ICON_PATHS.sync, tone: "teal", title: "Two-way Google Calendar sync", body: "Change an event in Google Calendar and Cleanmail follows. Change it in Cleanmail and Google follows." },
   { icon: ICON_PATHS.household, tone: "", title: "Shared with your household", body: `Up to ${HOUSEHOLD_SIZE} people, you included, see the same digest and calendar.` },
@@ -25,7 +25,7 @@ const beforeShutdown = [
 ];
 
 const steps = [
-  { title: "Download Cleanmail and connect Gmail", body: "Sign in with the Gmail account your school, camp, and coaches email." },
+  { title: "Get Cleanmail and connect Gmail", body: "Sign in with the Gmail account your school, camp, and coaches email." },
   { title: "Pick your senders", body: "Choose the school, camp, and sports senders. Your digest preview shows up quickly after setup." },
   { title: "Invite your household", body: `Add up to ${HOUSEHOLD_SIZE} people, you included, so everyone sees the same week.` },
 ];
@@ -34,7 +34,7 @@ const faqs = [
   { q: "When is Maple shutting down?", a: `Maple's own site says it will sunset on ${MAPLE_SHUTDOWN_DATE}, and that data is deleted after that date. Checked ${MAPLE_FACTS_CHECKED_ON}.` },
   { q: "What happens to my Maple subscription?", a: "Maple says annual plans won't renew and monthly plans stay active until the shutdown date." },
   { q: "Does Cleanmail do everything Maple did?", a: "No. Cleanmail does one job: it turns school and activity email into a digest sorted by kid and puts the dates on a family calendar with two-way Google sync. It doesn't do meal planning or lists." },
-  { q: "What do I need to use Cleanmail?", a: "An iPhone or Android phone and a Gmail account. Cleanmail connects to Gmail read-only, and your digest only covers the senders you pick." },
+  { q: "What do I need to use Cleanmail?", a: "A Gmail account and an iPhone or Android phone. In the United States, you can also sign up online with just a web browser. Cleanmail connects to Gmail read-only, and your digest only covers the senders you pick." },
   { q: "How much is Cleanmail?", a: `${TRIAL_TERMS} One plan covers your whole household.` },
 ];
 
@@ -45,18 +45,18 @@ const faqSchema = {
 };
 ---
 <BaseLayout
-  title={pageTitle("Maple Alternative for School Email")}
-  description={`Maple closes ${MAPLE_SHUTDOWN_DATE}. Cleanmail turns school email into a digest sorted by kid, with the dates on a calendar that syncs with Google.`}
+  title={pageTitle("Maple Alternative for School and Activity Email")}
+  description={`Maple closes ${MAPLE_SHUTDOWN_DATE}. Cleanmail turns school and activity email into a digest sorted by kid, with the dates on a calendar that syncs with Google.`}
   faqSchema={faqSchema}
  hideFooterAppLink={true}>
   <section class="ip">
     <p class="ip-eyebrow">Leaving Maple?</p>
-    <h1>Leaving Maple? Cleanmail handles your school email.</h1>
+    <h1>Leaving Maple? Cleanmail sums up your school and activity email.</h1>
     <p class="ip-lede">Maple helped a lot of families keep the week straight, and it's closing on {MAPLE_SHUTDOWN_DATE}. If school and activity email was the part you leaned on, Cleanmail can pick that up.</p>
     <TldrBox label={TLDR_LABEL} summary={PAGE_BOTTOM_LINES["/maple-alternative"]} />
 
     <div class="ip-section">
-      <h2>If school email was your favorite part of Maple</h2>
+      <h2>If school and activity email was your favorite part of Maple</h2>
       <p class="ip-sub">That's the part Cleanmail does. It doesn't do meal planning, lists, or trip planning.</p>
       <div class="ip-grid two">
         {carryOver.map((item) => (

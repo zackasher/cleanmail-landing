@@ -39,7 +39,7 @@ export const INVITE_SHARE_IMAGE_ALT = "A friend invited you to Cleanmail: get th
 export const STORE_BADGE_LABEL = "Download on the";
 // The Switching-from pages carry their own date: re-dating COMPETITOR_FACTS_CHECKED_ON would also re-date /compare, whose facts were not re-read.
 export const SWITCHING_FACTS_CHECKED_ON = "November 18, 2026";
-export const MAPLE_FACTS_CHECKED_ON = "October 9, 2026";
+export const MAPLE_FACTS_CHECKED_ON = "December 26, 2026";
 export const MAPLE_SHUTDOWN_DATE = "December 31, 2026";
 export const YOUTUBE_VIDEO_URL = "https://www.youtube.com/watch?v=WnpRfSZfQ8o";
 export const SITE_URL = "https://cleanmailapp.com";
