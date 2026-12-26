@@ -181,8 +181,8 @@ export const WEB_SIGN_UP_LOGO_HEIGHT = 136;
 export const WEB_SIGN_UP_LABEL = "Sign up online";
 // Counsel 12/26: any line about signing up online says "in the United States".
 export const WEB_SIGN_UP_NOTE = "Online sign-up is for families in the United States.";
-export const WEB_APP_SIGN_IN_LABEL = "Sign in";
-export const WEB_APP_FOOTER_LABEL = "Sign in on the web";
+export const WEB_APP_SIGN_IN_LABEL = "Sign up / Sign in";
+export const WEB_APP_FOOTER_LABEL = "Sign up or sign in on the web";
 
 // The author page bylines link to; the SEO checker wants a dedicated author URL listing every piece.
 export const AUTHOR_PATH = "/author/zack-asher";

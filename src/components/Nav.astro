@@ -91,7 +91,7 @@ const links = [
   nav{position:sticky;top:14px;z-index:50;width:calc(100% - 40px);max-width:2200px;margin:14px auto 0;display:flex;align-items:center;justify-content:space-between;padding:11px 26px;border:1px solid rgba(255,255,255,.55);border-radius:22px;box-shadow:0 12px 34px rgba(27,34,54,.10), inset 0 1px 0 rgba(255,255,255,.7)}
   nav::before{content:"";position:absolute;inset:0;z-index:-1;border-radius:inherit;background:linear-gradient(135deg, rgba(255,255,255,.34), rgba(255,255,255,.20));backdrop-filter:blur(8px) saturate(1.2)}
   nav{transition:width .55s cubic-bezier(.2,.7,.2,1)}
-  nav.compact{width:66%}
+  nav.compact{width:max(66%, min(calc(100% - 40px), 1010px))}
   .wordmark{position:relative;z-index:2;display:inline-flex;align-items:center;text-decoration:none}
   .wordmark .mark{height:40px;width:auto;display:block;filter:drop-shadow(0 1px 3px rgba(27,34,54,.16))}
   .navright{display:flex;align-items:center;gap:18px}
@@ -99,8 +99,11 @@ const links = [
   .chip{font-size:14px;font-weight:400;color:var(--ink);background:rgba(255,255,255,.82);border:1px solid rgba(74,111,227,.16);padding:8px 15px;border-radius:999px;text-decoration:none;transition:all .15s;white-space:nowrap}
   .chip:hover{border-color:rgba(74,111,227,.5);color:var(--purple);background:#fff}
   .chip.active{background:var(--purple);color:#fff;border-color:var(--purple);box-shadow:0 5px 14px rgba(74,111,227,.28)}
-  .signin{font-size:14px;font-weight:500;color:var(--purple);background:#fff;border:1.5px solid var(--purple);padding:7px 16px;border-radius:999px;text-decoration:none;transition:all .15s;white-space:nowrap}
-  .signin:hover{background:var(--purple);color:#fff;box-shadow:0 5px 14px rgba(74,111,227,.28)}
+  /* The border is the app's welcome-button shine: same colors, 110 degree angle, 2.5-button width and speed (2.1 seconds a pass). It rests between passes because this bar stays on screen while people read. */
+  .signin{font-size:14px;font-weight:500;color:#fff;border:2px solid transparent;background:linear-gradient(165deg,#6286f5 0%,#4a6fe3 38%,#2e47ae 100%) padding-box,linear-gradient(110deg,#2e47ae 0%,#4a6fe3 30%,#dce4ff 45%,#4a6fe3 60%,#2e47ae 100%) 100% 0/250% 100% border-box;animation:signInShine 5.3s linear infinite;padding:7px 16px;border-radius:999px;text-decoration:none;box-shadow:0 5px 14px rgba(74,111,227,.28);transition:transform .15s,box-shadow .15s;white-space:nowrap}
+  @keyframes signInShine{0%{background-position:0 0,100% 0}40%,100%{background-position:0 0,-66.667% 0}}
+  @media (prefers-reduced-motion:reduce){.signin{animation:none}}
+  .signin:hover{transform:translateY(-1px);box-shadow:0 8px 18px rgba(74,111,227,.36)}
   .burger{display:none;flex-direction:column;align-items:center;justify-content:center;gap:5px;width:42px;height:42px;padding:0;background:rgba(255,255,255,.82);border:1px solid rgba(74,111,227,.16);border-radius:12px;cursor:pointer}
   .burger span{display:block;width:24px;height:2.5px;border-radius:2px}
   .burger span:nth-child(1){background:#4A6FE3}
@@ -132,7 +135,8 @@ const links = [
   .drop:hover .drop-btn svg,.drop.open .drop-btn svg{transform:rotate(180deg)}
   .mobile-sub{margin:-4px 0 4px 14px;border-left:2px solid var(--line);padding-left:4px}
   .mobile-sub a{font-size:14px;padding:8px 12px;color:var(--muted)}
-  @media(max-width:940px){.seg{display:none}.signin{display:none}.burger{display:flex}}
+  @media(max-width:1020px){.seg{display:none}.burger{display:flex}.navright{gap:10px}}
+  @media(max-width:480px){nav.compact{width:calc(100% - 40px)}nav{padding:11px 14px}}
 </style>
 
 <script>
