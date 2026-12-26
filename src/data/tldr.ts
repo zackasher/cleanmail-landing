@@ -44,7 +44,7 @@ export const PAGE_BOTTOM_LINES: Record<string, TldrSummary> = {
     link: GET_PATH,
   },
   "/features": {
-    text: "Cleanmail sorts your school and activity email into one digest by person and adds the events to your Google Calendar automatically. Everyone at home shares it, and you can add anything else by voice or by snapping a photo of a flyer.",
+    text: "Cleanmail turns your school and activity email into one digest by person and adds the events to your Google Calendar automatically. Everyone at home shares it, and you can add anything else by voice or by snapping a photo of a flyer.",
     link: GET_PATH,
   },
   "/maple-alternative": {
