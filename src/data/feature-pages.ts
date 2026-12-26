@@ -5,12 +5,15 @@
 // No "audio never leaves your phone" here: on older Android and in a browser the platform's speech
 // service may process audio online (entry 51, corrected 2026-11-04).
 import { ICON_PATHS } from "../data-icons";
+import { HOUSEHOLD_SIZE, TRIAL_TERMS, WEB_SIGN_UP_NOTE } from "../config";
 
 export const FEATURE_PAGES_PATH_PREFIX = "/features/";
 
 export type FeatureTile = { icon: string; tone: string; title: string; body: string };
 export type FeatureStep = { title: string; body: string };
 export type FeatureScreenshot = { src: string; width: number; height: number; alt: string; waveform?: boolean };
+export type FeatureFact = { label: string; value: string };
+export type FeatureQuestion = { q: string; a: string };
 export type FeaturePage = {
   slug: string;
   menuLabel: string;
@@ -24,6 +27,9 @@ export type FeaturePage = {
   steps: FeatureStep[];
   screenshot: FeatureScreenshot;
   footnote?: string;
+  // The plain facts in one place: how AI answers and search results describe an app.
+  facts?: FeatureFact[];
+  questions?: FeatureQuestion[];
   afterLede?: string;
 };
 
@@ -36,11 +42,11 @@ export const FEATURE_PAGES: FeaturePage[] = [
   {
     slug: "school-email-to-google-calendar",
     menuLabel: "Email",
-    title: "School and Activity Email to Google Calendar",
+    title: "School and Activity Email to Calendar App",
     eyebrow: "Email to calendar",
-    seoHeading: "School and Activity Emails to Google Calendar, Automatically",
+    seoHeading: "The app that puts school and activity emails on your calendar, automatically",
     headline: "Stop forwarding school and activity emails to another app. Cleanmail finds them in your Gmail.",
-    lede: "Pick the school and activity senders once. Their dates go onto your Google Calendar, and one short digest sums up the rest by kid.",
+    lede: "Connect Gmail and pick the school and activity senders once. Their dates go onto your Google Calendar, and one short digest sums up the rest by kid.",
     tiles: [
       { icon: ICON_PATHS.inboxes, tone: "", title: "Pick your senders once", body: "The school, the coach, the camp. Your digest covers only those." },
       { icon: ICON_PATHS.calendarCheck, tone: "teal", title: "Dates on Google Calendar", body: "Two-way sync of the events Cleanmail adds." },
@@ -53,6 +59,21 @@ export const FEATURE_PAGES: FeaturePage[] = [
       { title: "Turn on Sync", body: "The dates show up on your Google Calendar." },
     ],
     screenshot: SENDERS_SCREENSHOT,
+    facts: [
+      { label: "How your email gets in", value: "Connects to your Gmail, read-only. Nothing to forward." },
+      { label: "What it sums up", value: "After setup, your digest summarizes only the senders you pick." },
+      { label: "Where the dates go", value: "Your Google Calendar, with two-way sync." },
+      { label: "Works on", value: `iPhone, Android and the web. ${WEB_SIGN_UP_NOTE}` },
+      { label: "Who can share it", value: `Up to ${HOUSEHOLD_SIZE} people at home on one plan, you included.` },
+      { label: "Price", value: TRIAL_TERMS },
+    ],
+    questions: [
+      { q: "Is there an app that takes dates from school emails and adds them to my calendar?", a: "Yes. Cleanmail: Family Inbox connects to your Gmail, finds the dates in email from the school and activity senders you pick, and adds them to your Google Calendar automatically." },
+      { q: "Do I have to forward my emails?", a: "No. Cleanmail connects to your Gmail, so there's nothing to forward and no new email address to hand out." },
+      { q: "Does it work with Outlook, Yahoo or iCloud email?", a: "Not today. Cleanmail works with Gmail and Google Calendar." },
+      { q: "Does it work with ParentSquare or Remind?", a: "Yes, if they send you email. Pick the sender, and those emails go into your digest with the rest." },
+      { q: "Can Cleanmail send or delete my email?", a: "No. Its Gmail access is read-only." },
+    ],
   },
   {
     slug: "flyer-to-calendar",
