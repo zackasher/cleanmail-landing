@@ -2,6 +2,7 @@ import type { APIRoute } from "astro";
 import {
   APP_STORE_URL,
   PLAY_STORE_URL,
+  WEB_APP_URL,
   PRICE_MONTHLY,
   PRICE_YEARLY,
   PRICE_YEARLY_PER_MONTH,
@@ -24,7 +25,8 @@ const pricingMarkdown = [
   `| Yearly | ${PRICE_YEARLY} a year (${PRICE_YEARLY_PER_MONTH}/month) |`,
   "",
   `- One parent pays. Up to ${HOUSEHOLD_SIZE} people at home share one plan, you included.`,
-  "- For iPhone and Android.",
+  "- For iPhone and Android, and on the web.",
+  `- Sign up online, in the United States: ${WEB_APP_URL}`,
   `- App Store: ${APP_STORE_URL}`,
   `- Google Play: ${PLAY_STORE_URL}`,
   `- Pricing page: ${SITE_ORIGIN}/pricing`,

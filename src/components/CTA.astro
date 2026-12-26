@@ -1,7 +1,7 @@
 ---
 import StoreBadge from "./StoreBadge.astro";
 import PlayStoreBadge from "./PlayStoreBadge.astro";
-import { SITE_STAGE, APP_STORE_URL, STORE_BADGE_LABEL, ANDROID_STORE_LIVE } from "../config";
+import { SITE_STAGE, APP_STORE_URL, STORE_BADGE_LABEL, ANDROID_STORE_LIVE, WEB_APP_URL, WEB_SIGN_UP_LABEL, WEB_SIGN_UP_NOTE, WEB_SIGN_UP_LOGO_PATH, WEB_SIGN_UP_LOGO_WIDTH, WEB_SIGN_UP_LOGO_HEIGHT, LOGO_ALT } from "../config";
 const SUPABASE_URL = "https://cxnxjnuvbsyymhxkrmpw.supabase.co";
 const SUPABASE_KEY = "sb_publishable_SicQ5RchA4Q5YI3DevGMlQ_1XWOPRjy";
 ---
@@ -22,14 +22,26 @@ const SUPABASE_KEY = "sb_publishable_SicQ5RchA4Q5YI3DevGMlQ_1XWOPRjy";
 )}
 
 {SITE_STAGE === "launched" && (
+  <>
   <div class="store-badges">
     <StoreBadge href={APP_STORE_URL} label={STORE_BADGE_LABEL} />
     {ANDROID_STORE_LIVE && <PlayStoreBadge />}
+    <a class="web-sign-up" href={WEB_APP_URL}>
+      <img src={WEB_SIGN_UP_LOGO_PATH} alt={LOGO_ALT} width={WEB_SIGN_UP_LOGO_WIDTH} height={WEB_SIGN_UP_LOGO_HEIGHT} />
+      {WEB_SIGN_UP_LABEL}
+    </a>
   </div>
+  <p class="web-sign-up-note">{WEB_SIGN_UP_NOTE}</p>
+  </>
 )}
 
 <style>
   .store-badges{display:flex;align-items:center;justify-content:center;gap:16px;flex-wrap:wrap}
+  /* The store screenshots' base gradient. Same height as the two badges. */
+  .web-sign-up{display:inline-flex;align-items:center;justify-content:center;gap:10px;box-sizing:border-box;width:181px;height:54px;border-radius:8px;color:#fff;font-size:17px;font-weight:600;letter-spacing:-.2px;white-space:nowrap;text-decoration:none;background:linear-gradient(165deg,#6286f5 0%,#4a6fe3 38%,#2e47ae 100%);transition:transform .15s}
+  .web-sign-up img{height:34px;width:auto;display:block}
+  .web-sign-up:hover{transform:translateY(-1px)}
+  .web-sign-up-note{margin:12px 0 0;text-align:center;font-size:13px;color:var(--muted)}
   .cta-block{text-align:center}
   .waitlist-form{display:flex;gap:10px;justify-content:center;flex-wrap:wrap}
   .waitlist-form input{min-width:240px;padding:14px 18px;border:1px solid var(--line);border-radius:999px;font-size:15px;color:var(--navy);background:#fff;outline:none;transition:border-color .15s}

@@ -172,8 +172,15 @@ export const PROMISE_ORANGE_SMALL_TEXT = "#A85A0F";
 export const SITE_DESCRIPTION_SHORT = "Get the schedule out of your head. Cleanmail turns school and activity email into one short digest sorted by kid, on a calendar your household shares.";
 export const SITE_DESCRIPTION_LONG = "Cleanmail: Family Inbox turns email from the school, sports and activity senders a parent picks in Gmail into one short digest sorted by kid (the digest summarizes only those senders), and puts the dates on a calendar the household shares, with Google Calendar sync. Up to 4 people at home share one plan, you included.";
 
-// The signed-in web app. A parent who already set up on the phone signs in here on a computer.
+// The web app: sign-in for everyone, and sign-up for parents in the United States since 12/26.
 export const WEB_APP_URL = "https://app.cleanmailapp.com";
+// The white logo mark on the sign-up button: 4 pixels per shown pixel.
+export const WEB_SIGN_UP_LOGO_PATH = "/cleanmail-logo-mark-white.webp";
+export const WEB_SIGN_UP_LOGO_WIDTH = 116;
+export const WEB_SIGN_UP_LOGO_HEIGHT = 136;
+export const WEB_SIGN_UP_LABEL = "Sign up online";
+// Counsel 12/26: any line about signing up online says "in the United States".
+export const WEB_SIGN_UP_NOTE = "Online sign-up is for families in the United States.";
 export const WEB_APP_SIGN_IN_LABEL = "Sign in";
 export const WEB_APP_FOOTER_LABEL = "Sign in on the web";
 
