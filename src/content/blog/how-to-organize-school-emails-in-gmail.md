@@ -96,7 +96,7 @@ This is the boring part, and it's also the part that keeps you from finding out 
 
 Labels and filters are a solid free system. Their limits show up as your family grows. New teachers and coaches appear every season, so your filter list goes stale. The labels sort the email, but you still have to read every newsletter to find the one line that matters. And the weekly sweep still depends on you remembering to do it during the busiest week of the month.
 
-## How does Cleanmail organize school email automatically?
+## How does Cleanmail summarize school and activity email automatically?
 
 This is the part I got tired of doing myself, so I built Cleanmail. It's an app for iPhone and Android that connects to your Gmail with read-only access. You name your kids, their activities, and the school, camp, and sports senders that matter, and your digest only covers the senders you pick. Cleanmail never changes your inbox.
 
