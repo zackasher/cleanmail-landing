@@ -169,7 +169,9 @@ export const SITE_TAGLINE_PROMISE = "Know what tomorrow brings.";
 // The footer's 13 px tagline needs 4.5:1 contrast and brand orange is about 2.6:1 there; this darker
 // orange measures 4.6:1 on the footer's warm background (Marketing 11/6).
 export const PROMISE_ORANGE_SMALL_TEXT = "#A85A0F";
-export const SITE_DESCRIPTION_SHORT = "Get the schedule out of your head. Cleanmail turns school and activity email into one short digest sorted by kid, on a calendar your household shares.";
+export const SITE_DESCRIPTION_SHORT = "Get the schedule out of your head. Cleanmail turns school and activity email into a short summary sorted by kid and a family calendar, automatically.";
+// Zack 12/26. Google shows the site name above the title, so our name goes last, where a cut costs nothing.
+export const HOME_SEARCH_TITLE = "The family calendar that writes itself from your emails | Cleanmail";
 export const SITE_DESCRIPTION_LONG = "Cleanmail: Family Inbox turns email from the school, sports and activity senders a parent picks in Gmail into one short digest sorted by kid (the digest summarizes only those senders), and puts the dates on a calendar the household shares, with Google Calendar sync. Up to 4 people at home share one plan, you included.";
 
 // The web app: sign-in for everyone, and sign-up for parents in the United States since 12/26.
